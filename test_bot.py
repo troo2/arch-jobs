@@ -39,6 +39,8 @@ NOW = datetime.now(timezone.utc).isoformat()
     ("مهندس ديكور ابحث عن عمل", None),
     ("كورس انتريور ديزاين، مطلوب التسجيل", None),
     ("شاهد أجمل تصميمات الديكور", None),
+    ("عاوزه مهندس رسومات تنفيذيه للتصميم الداخلي وحساب كميات", ("interior", "onsite")),
+    ("مهندس ديكور وعاوز شغل في القاهرة", None),
 ])
 def test_ads(text, want):
     assert filters.classify_ad(text, CFG) == want
