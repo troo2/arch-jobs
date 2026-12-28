@@ -77,7 +77,7 @@ function draw(){
   const b=base();
   tabs($('w'),W,'w',v=>b.filter(j=>inTab(j,st.t)&&(!v||j.work===v)).length);
   tabs($('t'),T,'t',v=>b.filter(j=>inTab(j,v)&&(!st.w||j.work===st.w)).length);
-  const x=b.filter(j=>inTab(j,st.t)&&(!st.w||j.work===st.w)).sort((p,q)=>(q.work==='freelance')-(p.work==='freelance')||(q.posted>p.posted?1:-1));
+  const x=b.filter(j=>inTab(j,st.t)&&(!st.w||j.work===st.w)).sort((p,q)=>new Date(q.posted)-new Date(p.posted));
     $('l').replaceChildren(...(x.length?x.map(card):[mk('p','مفيش شغل بالاختيارات دي. جرّب تشيل فلتر.','e')]))}
 const Q=['مطلوب مهندس ديكور','مطلوب مصمم داخلي','فريلانس انتريور','مطلوب معماري فريلانس','شوب دروينج فريلانس'],recent=btoa(JSON.stringify({'recent_posts:0':JSON.stringify({name:'recent_posts',args:''})}));
 const P={'فيسبوك':q=>'https://www.facebook.com/search/posts?q='+q+'&filters='+encodeURIComponent(recent),'انستجرام':q=>'https://www.instagram.com/explore/search/keyword/?q='+q,Threads:q=>'https://www.threads.com/search?q='+q+'&filter=recent'};
