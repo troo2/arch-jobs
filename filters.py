@@ -42,7 +42,7 @@ def region(text, cfg):
 
 
 def is_freelance(text, cfg):
-    return has_any(normalize(text), cfg["freelance_words"])
+    return has_any(normalize(text), cfg["freelance_words"], exact=True)
 
 
 def onsite_ok(text, cfg):
