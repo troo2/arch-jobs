@@ -1,13 +1,49 @@
 {
-"updated": "2026-12-28T19:15:32+00:00",
-"problems": [
-"LinkedIn: الموقع رد بكود 429"
-],
-"linkedin_turn": 4,
+"updated": "2026-12-28T20:01:07+00:00",
+"problems": [],
+"linkedin_turn": 6,
 "rejected": [
 "li:4506690778"
 ],
 "jobs": [
+{
+"id": "li-4506808874",
+"key": "li:4506808874",
+"work": "onsite",
+"cat": "drawings",
+"title": "Architectural Designer",
+"summary": "We're Hiring | Architectural Visualization Specialist (2D & 3D) HTCO – Engineering Consultancy Office is seeking a talented and creative Architectural Visualization Specialist to join its architectural team. The ideal candidate should have hands-on experience…",
+"url": "https://www.linkedin.com/jobs/view/4506808874",
+"origin": "",
+"source": "LinkedIn",
+"facts": [
+"HTCO",
+"Nasr City, Cairo, Egypt",
+"Full-time"
+],
+"region": "cairo",
+"posted": "2026-12-28T20:00:56+00:00",
+"exact": false
+},
+{
+"id": "li-4506814714",
+"key": "li:4506814714",
+"work": "onsite",
+"cat": "drawings",
+"title": "BIM Architect",
+"summary": "Job Description : * Develop and maintain BIM models using Revit, AutoCAD, and Navisworks. * Extract data related to electromechanical support systems, including BOQs and design parameters. * Coordinate and integrate support systems into BIM models while…",
+"url": "https://www.linkedin.com/jobs/view/4506814714",
+"origin": "",
+"source": "LinkedIn",
+"facts": [
+"Tawzef for Recruitment & HR Consultancy",
+"Cairo, Egypt",
+"Full-time"
+],
+"region": "cairo",
+"posted": "2026-12-28T20:00:51+00:00",
+"exact": false
+},
 {
 "id": "li-4505020225",
 "key": "li:4505020225",
