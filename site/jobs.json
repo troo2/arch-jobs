@@ -1,11 +1,108 @@
 {
-"updated": "2026-12-28T14:03:08+00:00",
-"problems": [],
-"linkedin_turn": 2,
+"updated": "2026-12-28T14:04:26+00:00",
+"problems": [
+"LinkedIn: الموقع رد بكود 429"
+],
+"linkedin_turn": 3,
 "rejected": [
 "li:4506690778"
 ],
 "jobs": [
+{
+"id": "li-4448847842",
+"key": "li:4448847842",
+"work": "onsite",
+"cat": "drawings",
+"title": "Senior Landscape Planning & Design Architect Eng.",
+"summary": "Company Description Criteria Design Group (CDG) is a multidisciplinary firm specializing in architecture, interior design, landscape design, and urban with its head office located in Maadi, Cairo. The team’s experts bring over fifteen years of experience…",
+"url": "https://www.linkedin.com/jobs/view/4448847842",
+"origin": "",
+"source": "LinkedIn",
+"facts": [
+"Criteria Design Group",
+"Qesm El Maadi, Cairo, Egypt",
+"Full-time"
+],
+"region": "cairo",
+"posted": "2026-12-28T14:04:21+00:00",
+"exact": false
+},
+{
+"id": "li-4506641714",
+"key": "li:4506641714",
+"work": "onsite",
+"cat": "drawings",
+"title": "Retail Development Senior Architect",
+"summary": "We're Hiring: Retail Development Senior Manager| KAD – Kerdany Advisory and Development We're looking for a senior architect to join our leadership team. This person will lead our Retail Development team and, together with our Executive Management, represent…",
+"url": "https://www.linkedin.com/jobs/view/4506641714",
+"origin": "",
+"source": "LinkedIn",
+"facts": [
+"KAD Commercial Property Management",
+"Heliopolis, Cairo, Egypt",
+"Full-time"
+],
+"region": "cairo",
+"posted": "2026-12-28T14:04:16+00:00",
+"exact": false
+},
+{
+"id": "li-4506800805",
+"key": "li:4506800805",
+"work": "onsite",
+"cat": "drawings",
+"title": "Site Architect",
+"summary": "Company Description IEC Architects + Engineers, founded in 1999 by Dr. Arch. Faysal Abo El Azm, has delivered design, project management, and engineering consultancy services across Egypt and the broader Middle East for more than 25 years. The firm partners…",
+"url": "https://www.linkedin.com/jobs/view/4506800805",
+"origin": "",
+"source": "LinkedIn",
+"facts": [
+"IEC Architects + Engineers",
+"Cairo, Egypt",
+"Full-time"
+],
+"region": "cairo",
+"posted": "2026-12-28T14:04:11+00:00",
+"exact": false
+},
+{
+"id": "li-4506634646",
+"key": "li:4506634646",
+"work": "onsite",
+"cat": "drawings",
+"title": "Architectural BIM Engineer",
+"summary": "Job Description We're looking for a detail-oriented and innovative Architectural BIM Modeler to join our growing team in Cairo, Egypt. In this role, you will be responsible for developing and managing comprehensive Building Information Models that drive…",
+"url": "https://www.linkedin.com/jobs/view/4506634646",
+"origin": "",
+"source": "LinkedIn",
+"facts": [
+"Egis in Africa",
+"Cairo, Cairo, Egypt",
+"Full-time"
+],
+"region": "cairo",
+"posted": "2026-12-28T14:04:06+00:00",
+"exact": false
+},
+{
+"id": "li-4504735553",
+"key": "li:4504735553",
+"work": "onsite",
+"cat": "drawings",
+"title": "Senior Architectural Bim Engineer",
+"summary": "Algihaz is one of Saudi Arabia's leading engineering, procurement, and construction (EPC) companies, Algihaz contracting has been delivering engineering design and construction excellence in infrastructure and essential services for over 45 years. We Are…",
+"url": "https://www.linkedin.com/jobs/view/4504735553",
+"origin": "",
+"source": "LinkedIn",
+"facts": [
+"Algihaz Holding",
+"Cairo, Egypt",
+"Full-time"
+],
+"region": "cairo",
+"posted": "2026-12-28T14:04:01+00:00",
+"exact": false
+},
 {
 "id": "li-4504794370",
 "key": "li:4504794370",
