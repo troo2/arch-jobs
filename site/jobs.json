@@ -1,11 +1,49 @@
 {
-"updated": "2026-12-28T13:37:24+00:00",
+"updated": "2026-12-28T13:44:49+00:00",
 "problems": [
 "LinkedIn: الموقع رد بكود 429"
 ],
-"linkedin_turn": 0,
+"linkedin_turn": 1,
 "rejected": [],
 "jobs": [
+{
+"id": "li-4504794370",
+"key": "li:4504794370",
+"work": "onsite",
+"cat": "drawings",
+"title": "Sr. Draftsman",
+"summary": "ECOTEL is looking for an experienced Senior Draftsman to join our Data Center Business Unit (DCBU). We are seeking a detail-oriented professional with strong technical drafting experience in data center infrastructure, MEP systems, and multidisciplinary…",
+"url": "https://www.linkedin.com/jobs/view/4504794370",
+"origin": "",
+"source": "LinkedIn",
+"facts": [
+"ECOTEL",
+"Cairo, Egypt",
+"Full-time"
+],
+"region": "cairo",
+"posted": "2026-12-28T13:44:44+00:00",
+"exact": false
+},
+{
+"id": "li-4506642773",
+"key": "li:4506642773",
+"work": "onsite",
+"cat": "drawings",
+"title": "Senior Architectural Technical Office Engineer",
+"summary": "About the role: As a Senior Architectural Technical Office Engineer you will be responsible for managing and coordinating architectural technical office activities across our retail projects, ensuring design accuracy, technical compliance, and smooth project…",
+"url": "https://www.linkedin.com/jobs/view/4506642773",
+"origin": "",
+"source": "LinkedIn",
+"facts": [
+"Lychee Egypt",
+"Qesm El Maadi, Cairo, Egypt",
+"Full-time"
+],
+"region": "cairo",
+"posted": "2026-12-28T13:44:39+00:00",
+"exact": false
+},
 {
 "id": "li-4506815340",
 "key": "li:4506815340",
