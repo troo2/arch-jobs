@@ -53,6 +53,11 @@ def test_linkedin(title, place, kind, desc, want):
     assert filters.classify_linkedin(title, place, kind, desc, CFG) == want
 
 
+def test_social_link():
+    assert filters.social_link("مطلوب\nhttps://www.facebook.com/share/1A/\nالان") == "https://www.facebook.com/share/1A/"
+    assert filters.social_link("https://facebook.com.evil.net/x") is None
+
+
 def test_places_are_whole_words():
     assert filters.region("مطلوب مدرب الرياضة", CFG) is None
     assert filters.region("العمل بالرياض", CFG) == "gulf"

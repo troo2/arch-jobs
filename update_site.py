@@ -23,7 +23,7 @@ class Collector(bot.Bot):
         super().__init__("unused", cfg, store)
         self.rows = []
 
-    def queue(self, key, match, source, title, summary, url, *facts, posted=None):
+    def queue(self, key, match, source, title, summary, url, *facts, posted=None, origin=None):
         if self.store.seen(key):
             return
         self.store.add_job(key, title, match[1] == "freelance")
@@ -32,6 +32,7 @@ class Collector(bot.Bot):
         self.rows.append({
             "id": re.sub(r"[^A-Za-z0-9]", "-", key.replace("مستقل", "mostaql").replace("خمسات", "khamsat"))[:80],
             "key": key, "work": match[1], "cat": match[0], "title": title, "summary": summary, "url": url,
+            "origin": origin or "",
             "source": source, "facts": [f for f in facts if f],
             "region": filters.region(" ".join([title, summary, *facts]), self.cfg) or "",
             "posted": (posted or now).isoformat(timespec="seconds"), "exact": posted is not None})

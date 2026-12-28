@@ -120,7 +120,7 @@ class Bot:
                 problems.append(f"{name}: بيانات غير متوقعة ({type(e).__name__})")
         return self.store.count() - before, problems
 
-    def queue(self, key, match, source, title, summary, url, *facts, posted=None):
+    def queue(self, key, match, source, title, summary, url, *facts, posted=None, origin=None):
         lines = [f"<b>{WORK[match[1]]} | {CATEGORY[match[0]]}</b>", f"<b>{html.escape(title)}</b>"]
         lines += [html.escape(f) for f in facts if f]
         if summary:
@@ -140,7 +140,7 @@ class Bot:
                 # Keyed by text, so a job reposted in several channels arrives once.
                 key = "tg:" + hashlib.sha256(filters.normalize(p["text"]).encode()).hexdigest()
                 self.queue(key, match, f"@{name}", *filters.brief(p["text"], self.cfg), p["url"],
-                           self.place_note(p["text"], match[1]), posted=p["date"])
+                           self.place_note(p["text"], match[1]), posted=p["date"], origin=filters.social_link(p["text"]))
         if posts:
             self.store.run("UPDATE channels SET last_seen=? WHERE name=?", posts[-1]["num"], name)
 

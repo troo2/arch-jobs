@@ -92,6 +92,12 @@ def brief(text, cfg, limit=260):
     return shorten(lines[i], 120), shorten(rest, limit)
 
 
+def social_link(text):
+    """The original post, when a channel reposts it from another network."""
+    m = re.search(r"https://(?:www\.|m\.|web\.)?(?:facebook|instagram|threads|linkedin)\.(?:com|net)/[^\s<>\"']+", text)
+    return m.group(0) if m else None
+
+
 def shorten(text, limit):
     text = re.sub(r"\s+", " ", text).strip()
     return text if len(text) <= limit else text[:limit].rsplit(" ", 1)[0] + "…"
