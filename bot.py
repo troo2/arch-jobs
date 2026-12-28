@@ -16,7 +16,7 @@ import sources
 
 HERE = Path(__file__).resolve().parent
 CATEGORY = {"drawings": "📐 رسومات معمارية", "interior": "🛋 انتريور"}
-WORK = {"freelance": "🔥 فري لانس", "onsite": "🏗 On-site"}
+WORK = {"freelance": "🔥 فري لانس", "remote": "🌍 Remote", "onsite": "🏗 On-site"}
 HELP = """أنا بتابع شغل الرسومات المعمارية والانتريور وببعتلك الجديد أول بأول.
 
 /check - دوّر دلوقتي

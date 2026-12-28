@@ -23,7 +23,9 @@ NOW = datetime.now(timezone.utc).isoformat()
     ("مطلوب مهندس ديكور", ("interior", "onsite")),
     ("مطلوب مهندس ديكور بالرياض", None),
     ("مطلوب مهندس ديكور بالاسكندرية", None),
-    ("Hiring interior designer, remote full time", None),
+    ("Hiring interior designer, remote full time", ("interior", "remote")),
+    ("مطلوب مهندس معماري للعمل عن بعد لمكتب بالرياض", ("drawings", "remote")),
+    ("مطلوب مهندس مدني عن بعد", None),
     ("We are hiring a freelance architect for shop drawings", ("drawings", "freelance")),
     ("مطلوب مهندس معمارى أوتوكاد بالقطعة", ("drawings", "freelance")),
     ("مطلوب مهندس معماري دوام كامل بالقاهرة", ("drawings", "onsite")),
@@ -223,8 +225,8 @@ def test_site_update_merges(tmp_path, monkeypatch):
     out = tmp_path / "jobs.json"
     update_site.update(out)
     first = json.loads(out.read_text(encoding="utf-8"))
-    assert len(first["jobs"]) == 3 and not first["problems"]
-    assert len({j["id"] for j in first["jobs"]}) == 3
+    assert len(first["jobs"]) == 4 and not first["problems"]
+    assert len({j["id"] for j in first["jobs"]}) == 4
     first["jobs"].append({**first["jobs"][0], "id": "old", "key": "old", "title": "old", "posted": (
         datetime.now(timezone.utc) - timedelta(days=5, hours=1)).isoformat()})
     out.write_text(json.dumps(first), encoding="utf-8")

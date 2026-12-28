@@ -47,7 +47,7 @@ article p{margin:4px 0;color:var(--soft);font-size:15px;overflow-wrap:anywhere}
 <p id="z">الإعلانات متجمّعة تلقائياً من مواقعها الأصلية، فاتأكد من صاحب الإعلان قبل ما تبعت بياناتك، وماتدفعش فلوس مقابل شغل. علامات "احفظ" و"قدّمت" بتتحفظ في متصفحك بس.</p></main>
 <script>{
 const $=i=>document.getElementById(i),mk=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
-const W={'':'الكل',freelance:'فري لانس',onsite:'On-site'},T={'':'المتاح',saved:'محفوظ',applied:'قدّمت',hidden:'مخفي'},C={drawings:'رسومات معمارية',interior:'انتريور'};
+const W={'':'الكل',freelance:'فري لانس',remote:'Remote',onsite:'On-site'},T={'':'المتاح',saved:'محفوظ',applied:'قدّمت',hidden:'مخفي'},C={drawings:'رسومات معمارية',interior:'انتريور'};
 let mem={};try{mem=JSON.parse(localStorage.getItem('jobs-ui')||'{}')}catch{}
 const st={w:mem.w||'',t:'',c:mem.c||'',r:mem.r||'',q:''},last=mem.seen||'';
 let jobs=[],marks={},updated='';

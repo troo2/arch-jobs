@@ -45,21 +45,26 @@ def is_freelance(text, cfg):
     return has_any(normalize(text), cfg["freelance_words"], exact=True)
 
 
+def is_remote(text, cfg):
+    return has_any(normalize(text), cfg["remote_words"])
+
+
 def onsite_ok(text, cfg):
     """On-site work is wanted in Greater Cairo only. An ad that names no place passes."""
-    return region(text, cfg) in ("cairo", None) and not (
-        has_any(normalize(text), cfg["remote_words"]) and not has_any(normalize(text), cfg["onsite_words"]))
+    return region(text, cfg) in ("cairo", None)
 
 
 def classify_ad(text, cfg, need_hiring=True):
     """(category, work) for a free-text ad, or None. Both kinds of work may be
-    freelance, or on-site in Greater Cairo."""
+    freelance, remote from anywhere, or on-site in Greater Cairo."""
     if need_hiring and not has_any(normalize(text), cfg["hiring_words"]):
         return None
     cat = category(text, cfg)
     if cat and is_freelance(text, cfg):
         return cat, "freelance"
     wanted = cat == "interior" or (cat and technical_line(text, cfg))
+    if wanted and is_remote(text, cfg):
+        return cat, "remote"
     return (cat, "onsite") if wanted and onsite_ok(text, cfg) else None
 
 
@@ -85,6 +90,8 @@ def classify_linkedin(title, place, employment, description, cfg):
     # A Gulf "contract" is usually a relocation job, so there it must also be remote.
     if is_freelance(text, cfg) or (short_term and (not in_gulf or has_any(normalize(text), cfg["remote_words"]))):
         return cat, "freelance"
+    if is_remote(f"{text}\n{place}", cfg):
+        return cat, "remote"
     return (cat, "onsite") if region(place, cfg) == "cairo" else None
 
 
