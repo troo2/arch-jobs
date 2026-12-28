@@ -52,14 +52,26 @@ def onsite_ok(text, cfg):
 
 
 def classify_ad(text, cfg, need_hiring=True):
-    """(category, work) for a free-text ad, or None. Drawings must be freelance;
-    interior may be freelance, or on-site in Greater Cairo."""
+    """(category, work) for a free-text ad, or None. Both kinds of work may be
+    freelance, or on-site in Greater Cairo."""
     if need_hiring and not has_any(normalize(text), cfg["hiring_words"]):
         return None
     cat = category(text, cfg)
     if cat and is_freelance(text, cfg):
         return cat, "freelance"
-    return (cat, "onsite") if cat == "interior" and onsite_ok(text, cfg) else None
+    wanted = cat == "interior" or (cat and technical_line(text, cfg))
+    return (cat, "onsite") if wanted and onsite_ok(text, cfg) else None
+
+
+def technical_line(text, cfg):
+    """The line that names an architectural job. Civil or electrical ads often
+    mention AutoCAD or an architecture degree, so those lines do not count."""
+    for line in text.splitlines():
+        t = normalize(line)
+        if len(t) <= 100 and has_any(t, cfg["technical_job_words"]) and not has_any(
+                t, cfg["requirement_words"] + cfg["other_field_words"]):
+            return line
+    return None
 
 
 def classify_linkedin(title, place, employment, description, cfg):
@@ -73,7 +85,7 @@ def classify_linkedin(title, place, employment, description, cfg):
     # A Gulf "contract" is usually a relocation job, so there it must also be remote.
     if is_freelance(text, cfg) or (short_term and (not in_gulf or has_any(normalize(text), cfg["remote_words"]))):
         return cat, "freelance"
-    return (cat, "onsite") if cat == "interior" and region(place, cfg) == "cairo" else None
+    return (cat, "onsite") if region(place, cfg) == "cairo" else None
 
 
 def title_category(title, cfg):
@@ -87,9 +99,15 @@ def brief(text, cfg, limit=260):
     if not lines:
         return "", ""
     words = cfg["interior_words"] + cfg["drawings_words"]
-    i = next((n for n, l in enumerate(lines) if has_any(normalize(l), words)), 0)
+    named = None if has_any(normalize(text), cfg["interior_words"]) else technical_line("\n".join(lines), cfg)
+    i = lines.index(named) if named else next((n for n, l in enumerate(lines) if has_any(normalize(l), words)), 0)
     rest = " • ".join(lines[i + 1:] or lines[:i])
-    return shorten(lines[i], 120), shorten(rest, limit)
+    return shorten(clean_title(lines[i]), 120), shorten(rest, limit)
+
+
+def clean_title(line):
+    """Drop list numbers, bullets and emoji in front of a title."""
+    return re.sub(r"^[^\w(]*(?:\d+[^\w\s(]+\s*)?[^\w(]*", "", line) or line
 
 
 def social_link(text):

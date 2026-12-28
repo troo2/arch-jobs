@@ -56,6 +56,11 @@ def update(path):
     now = datetime.now(timezone.utc)
     cutoff = (now - timedelta(days=KEEP_DAYS)).isoformat()
     jobs = sorted((j for j in c.rows + old["jobs"] if j["posted"] >= cutoff), key=lambda j: j["posted"], reverse=True)
+    # The same ad is often posted again with small changes; keep the newest.
+    unique = {}
+    for j in jobs:
+        unique.setdefault((filters.normalize(j["title"]), filters.normalize(j["summary"])[:60]), j)
+    jobs = list(unique.values())
     rejected = [r[0] for r in store.run("SELECT key FROM jobs WHERE message IS NULL ORDER BY rowid")][-500:]
     data = {"updated": now.isoformat(timespec="seconds"), "problems": problems,
             "linkedin_turn": int(store.get("linkedin_turn") or 0), "rejected": rejected, "jobs": jobs}

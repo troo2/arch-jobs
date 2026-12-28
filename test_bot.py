@@ -26,9 +26,13 @@ NOW = datetime.now(timezone.utc).isoformat()
     ("Hiring interior designer, remote full time", None),
     ("We are hiring a freelance architect for shop drawings", ("drawings", "freelance")),
     ("مطلوب مهندس معمارى أوتوكاد بالقطعة", ("drawings", "freelance")),
-    ("مطلوب مهندس معماري دوام كامل بالقاهرة", None),
+    ("مطلوب مهندس معماري دوام كامل بالقاهرة", ("drawings", "onsite")),
+    ("مطلوب للتعيين\nرسام أوتوكاد معماري\nمدينة نصر", ("drawings", "onsite")),
+    ("مطلوب مهندس معماري بالرياض", None),
+    ("مطلوب مهندس مدني مكتب فني\nاجادة اوتوكاد\nالقاهرة", None),
+    ("مطلوب مهندس موقع\nبكالوريوس هندسة معمارية\nالقاهرة", None),
     ("مطلوب مهندس مدني فريلانس", None),
-    ("مطلوب مهندس معماري خبرة بالمشروعات السكنية", None),
+    ("مطلوب مهندس معماري للعمل بالمشروعات السكنية", ("drawings", "onsite")),
     ("مطلوب مهندس مدني خبرة تشطيبات بمدينة نصر", None),
     ("مهندس ديكور ابحث عن عمل", None),
     ("كورس انتريور ديزاين، مطلوب التسجيل", None),
@@ -46,11 +50,17 @@ def test_ads(text, want):
     ("Interior Designer", "Riyadh, Saudi Arabia", "Contract", "Fully remote", ("interior", "freelance")),
     ("Architect", "Dubai, United Arab Emirates", "Full-time", "This is a freelance role", ("drawings", "freelance")),
     ("Architectural Draftsman", "Cairo, Egypt", "Part-time", "", ("drawings", "freelance")),
-    ("Architectural Draftsman", "Cairo, Egypt", "Full-time", "", None),
+    ("Architectural Draftsman", "Cairo, Egypt", "Full-time", "", ("drawings", "onsite")),
     ("Senior Solution Architect", "Cairo, Egypt", "Contract", "", None),
 ])
 def test_linkedin(title, place, kind, desc, want):
     assert filters.classify_linkedin(title, place, kind, desc, CFG) == want
+
+
+def test_clean_title():
+    for raw in ("2\ufe0f\u20e3 مهندس معماري", "10- مهندس معماري", "📢 مهندس معماري", "1. مهندس معماري", "مهندس معماري"):
+        assert filters.clean_title(raw) == "مهندس معماري"
+    assert filters.clean_title("3D designer") == "3D designer"
 
 
 def test_social_link():

@@ -1,9 +1,43 @@
 {
-"updated": "2026-12-28T12:59:50+00:00",
+"updated": "2026-12-28T13:02:39+00:00",
 "problems": [],
 "linkedin_turn": 0,
 "rejected": [],
 "jobs": [
+{
+"id": "tg-93790d5d479d41c4f4a631b82c65e9029392e04648b58ea88a3f851d918cf1a2",
+"key": "tg:93790d5d479d41c4f4a631b82c65e9029392e04648b58ea88a3f851d918cf1a2",
+"work": "onsite",
+"cat": "drawings",
+"title": "مهندس مكتب فني معماري",
+"summary": "3️⃣ مهندس مكتب فني كهرباء • 4️⃣ مهندس مكتب فني ميكانيكا • 💼 خبرة من 3 إلى 5 سنوات في أعمال المكتب الفني. • 📍 مقر الشركة أو مواقع المشروعات حسب التكليف. • ✅ الشروط المطلوبة • ▪️ بكالوريوس هندسة في التخصص المطلوب. • ▪️ إجادة تامة لبرنامج AutoCAD. • ▪️ إعداد…",
+"url": "https://t.me/engob_eg/22410",
+"origin": "",
+"source": "@engob_eg",
+"facts": [
+"المكان مش مكتوب"
+],
+"region": "",
+"posted": "2026-12-28T11:38:59+00:00",
+"exact": true
+},
+{
+"id": "tg-429e1c8173102d18225bba1fc2dfc4482b585b933b3618c4751bd7757bbadd26",
+"key": "tg:429e1c8173102d18225bba1fc2dfc4482b585b933b3618c4751bd7757bbadd26",
+"work": "onsite",
+"cat": "drawings",
+"title": "مهندس تنفيذ معماري",
+"summary": "3️⃣ مهندس تنفيذ كهرباء • 4️⃣ مهندس تنفيذ ميكانيكا • 💼 خبرة من 3 إلى 5 سنوات. • 📍 العمل بمواقع مشروعات الشركة حسب التكليف. • ✅ الشروط • ▪️ بكالوريوس هندسة في التخصص المطلوب. • ▪️ خبرة في التنفيذ والإشراف بالمواقع. • ▪️ إجادة AutoCAD وقراءة اللوحات الهندسية. •…",
+"url": "https://t.me/engob_eg/22409",
+"origin": "",
+"source": "@engob_eg",
+"facts": [
+"المكان مش مكتوب"
+],
+"region": "",
+"posted": "2026-12-28T10:34:43+00:00",
+"exact": true
+},
 {
 "id": "mostaql-1301382",
 "key": "مستقل:1301382",
@@ -33,11 +67,28 @@
 "exact": true
 },
 {
+"id": "tg-96b86b09eb0db0af51cfe0f973ab7ce5dcfa8fca00aa610c33b21e1bb5d0e1d9",
+"key": "tg:96b86b09eb0db0af51cfe0f973ab7ce5dcfa8fca00aa610c33b21e1bb5d0e1d9",
+"work": "onsite",
+"cat": "drawings",
+"title": "مطلوب مهندس/ة معماري/ة – مكتب التصميم",
+"summary": "الشركة الدولية للتجارة والإنشاء (اتاك) – مدينة نصر • المهام: • تصميم معماري ولاندسكيب للفيلات والمشروعات • إعداد التصميمات المبدئية والنهائية والرسومات التنفيذية والتفاصيل • عمل موديلات 3D وصور (Renders) لعرض التصميم على العميل • التنسيق مع المكتب الفني…",
+"url": "https://t.me/Engineering_Jobs19/35411",
+"origin": "",
+"source": "@Engineering_Jobs19",
+"facts": [
+"القاهرة الكبرى"
+],
+"region": "cairo",
+"posted": "2026-12-27T18:45:43+00:00",
+"exact": true
+},
+{
 "id": "tg-2c99820a81c933609815fe660da10a78523d1c5f30dbe4b263cc3ccbc1ba0f43",
 "key": "tg:2c99820a81c933609815fe660da10a78523d1c5f30dbe4b263cc3ccbc1ba0f43",
 "work": "onsite",
 "cat": "interior",
-"title": "1. Senior Interior Designer",
+"title": "Senior Interior Designer",
 "summary": "خبرة من 3 إلى 5 سنوات. • إجادة 3Ds Max, Corona / V-Ray, AutoCAD & Photoshop. • 2. Technical Office Architect • خبرة من 3 إلى 5 سنوات. • خبرة في اللوحات التنفيذية والتفاصيل الفنية وحصر الكميات والتسعير. • 📍 مكان العمل: القاهرة الجديدة. • 📩 للتقديم: إرسال CV…",
 "url": "https://t.me/Jop_opportunities_for_engineers1/27181",
 "origin": "https://www.facebook.com/share/1ASw6EuWM2/",
@@ -82,7 +133,7 @@
 "key": "tg:f2bb035ce17a4eab0e0b3663a2d26df4e7d02c950d03cdf4fce5c1805e5a0cba",
 "work": "onsite",
 "cat": "interior",
-"title": "📢 مطلوب مهندس تشطيبات وتصنيع أثاث",
+"title": "مطلوب مهندس تشطيبات وتصنيع أثاث",
 "summary": "🏢 Oranje Interiors • 📍 مدينة السادس من أكتوبر • 💼 دوام كامل • 👷 خبرة لا تقل عن 5 سنوات في التشطيبات. • ✅ المؤهل: • فنون تطبيقية أو هندسة معمارية أو هندسة مدنية. • ▪️ الإشراف على تنفيذ التشطيبات بالمواقع. • ▪️ متابعة تصنيع الأثاث والأعمال الخشبية بالمصنع. • ▪️…",
 "url": "https://t.me/engob_eg/22405",
 "source": "@engob_eg",
@@ -136,6 +187,142 @@
 "exact": true
 },
 {
+"id": "tg-63fb4ef519491e6f125b1b1f9031eed6da61023690aedabf2ec12faff686dc6d",
+"key": "tg:63fb4ef519491e6f125b1b1f9031eed6da61023690aedabf2ec12faff686dc6d",
+"work": "onsite",
+"cat": "drawings",
+"title": "مهندس معماري إشراف.",
+"summary": "11- 3 مهندسين مدني إشراف بأكتوبر وسوهاج والمنيا. • الخبرة للوظائف من 9 إلى 11 من 5 إلى 7 سنوات حصراً. • 🔹 مشروعات المستشفيات بالأقصر • 12- مهندس ميكانيكا إشراف. • 13- مهندس كهرباء إشراف. • 14- مهندس مدني إشراف. • يشترط خبرة 5–10 سنوات والإقامة بالأقصر والخبرة…",
+"url": "https://t.me/engob_eg/22404",
+"origin": "",
+"source": "@engob_eg",
+"facts": [
+"القاهرة الكبرى"
+],
+"region": "cairo",
+"posted": "2026-12-26T11:24:25+00:00",
+"exact": true
+},
+{
+"id": "tg-c90ea6b26cd3ffde2457944780ce48fd9ba208b61215e6bd2d867a5ee446b284",
+"key": "tg:c90ea6b26cd3ffde2457944780ce48fd9ba208b61215e6bd2d867a5ee446b284",
+"work": "onsite",
+"cat": "drawings",
+"title": "Architectural BIM engineer",
+"summary": "Job code arch-bim-01 • ARCHITECTURAL DESIGN & 3D VISUALIZATION-D-01 • Job code Arch-D-01 • Office Location: Haram, Giza",
+"url": "https://t.me/Jop_opportunities_for_engineers1/27155",
+"origin": "",
+"source": "@Jop_opportunities_for_engineers1",
+"facts": [
+"القاهرة الكبرى"
+],
+"region": "cairo",
+"posted": "2026-12-26T06:37:30+00:00",
+"exact": true
+},
+{
+"id": "tg-c2b5a1f79f7e56b69f804d7db90bfde856edf21b918a24f153ed20cb71f59601",
+"key": "tg:c2b5a1f79f7e56b69f804d7db90bfde856edf21b918a24f153ed20cb71f59601",
+"work": "onsite",
+"cat": "drawings",
+"title": "Architectural Technical Office Engineers.",
+"summary": "Mechanical Technical Office Engineers. • Electrical Technical Office Engineers. • Job Requirements & Responsibilities: • Minimum 5 years of relevant experience in construction projects. • Full knowledge of all Technical Office activities and procedures. •…",
+"url": "https://t.me/Engineering_Jobs19/35381",
+"origin": "",
+"source": "@Engineering_Jobs19",
+"facts": [
+"المكان مش مكتوب"
+],
+"region": "",
+"posted": "2026-12-24T15:42:53+00:00",
+"exact": true
+},
+{
+"id": "tg-98022b8383db4f9ec4d246534cfc5c2d127e459847e93683607d7c44ac118389",
+"key": "tg:98022b8383db4f9ec4d246534cfc5c2d127e459847e93683607d7c44ac118389",
+"work": "onsite",
+"cat": "interior",
+"title": "(Execution & Interior Fit-out)",
+"summary": "Position: Finishing Site Engineer • Working Hours: Full-time | Experience: 2–4 years • Location : New Cairo • Bachelors / college degree in Architecture or equivalent • (AutoCAD is must and Microsoft office ) • Preferred: Nasr City and New Cairo residents,…",
+"url": "https://t.me/Engineering_Jobs19/35370",
+"origin": "",
+"source": "@Engineering_Jobs19",
+"facts": [
+"القاهرة الكبرى"
+],
+"region": "cairo",
+"posted": "2026-12-23T20:03:01+00:00",
+"exact": true
+},
+{
+"id": "tg-a023884f280ab7b109123b94e3d462a890ad2f7473f904f734bb003062da9bd7",
+"key": "tg:a023884f280ab7b109123b94e3d462a890ad2f7473f904f734bb003062da9bd7",
+"work": "onsite",
+"cat": "drawings",
+"title": "Junior Architect Design Engineer",
+"summary": "Code: (JAD-50) • Experience: (2-5) Years of experience • Revit is a must. • Hospitality experience is preferred. • 2. Senior Architect Design Engineer • Code: (SAD-51) • Experience: (6-8) Years of experience • Revit is a must. • Hospitality experience is…",
+"url": "https://t.me/engob_eg/22401",
+"origin": "",
+"source": "@engob_eg",
+"facts": [
+"المكان مش مكتوب"
+],
+"region": "",
+"posted": "2026-12-23T16:21:50+00:00",
+"exact": true
+},
+{
+"id": "tg-10a0ccc4601c99b3279da823dcaa1170ea7b589a3843131f59885debe6fe5178",
+"key": "tg:10a0ccc4601c99b3279da823dcaa1170ea7b589a3843131f59885debe6fe5178",
+"work": "onsite",
+"cat": "drawings",
+"title": "مطلوب مهندس/ة مكتب فني معماري – تشطيبات",
+"summary": "مطلوب مهندس/ة مكتب فني معماري للانضمام لفريق العمل في مدينة بدر. • المتطلبات والمهام: • خبرة من 2 إلى 3 سنوات في مجال التشطيبات. • متابعة الأعمال بالمواقع حسب احتياج المشروع. • حصر الكميات وإعداد المقايسات. • إعداد ورسم لوحات 2D التنفيذية (Shop Drawings). •…",
+"url": "https://t.me/Jop_opportunities_for_engineers1/27143",
+"origin": "",
+"source": "@Jop_opportunities_for_engineers1",
+"facts": [
+"القاهرة الكبرى"
+],
+"region": "cairo",
+"posted": "2026-12-23T08:23:54+00:00",
+"exact": true
+},
+{
+"id": "tg-cdb28959d86e4974635da285a5f614add1a718d2beaeb04c6523dee6262188d3",
+"key": "tg:cdb28959d86e4974635da285a5f614add1a718d2beaeb04c6523dee6262188d3",
+"work": "onsite",
+"cat": "interior",
+"title": "مهندس موقع تشطيبات (تنفيذ وديكور)",
+"summary": "المنصب: مهندس موقع تشطيبات (Site Finishing Engineer) • ساعات العمل: دوام كامل سنوات الخبرة: من 3 إلى 5 سنوات المهام والمسؤوليات:الإشراف على التنفيذ: متابعة جميع بنود التشطيبات الداخلية والخارجية بالموقع. • استلام الأعمال بدقة وضمان مطابقتها للمواصفات الفنية.…",
+"url": "https://t.me/Engineering_Jobs19/35350",
+"origin": "",
+"source": "@Engineering_Jobs19",
+"facts": [
+"القاهرة الكبرى"
+],
+"region": "cairo",
+"posted": "2026-12-22T19:51:27+00:00",
+"exact": true
+},
+{
+"id": "tg-ecc3911baa7eb86457ef4048f8bfcd56e4a2d8e40e804cd3645fbed0a3f8a942",
+"key": "tg:ecc3911baa7eb86457ef4048f8bfcd56e4a2d8e40e804cd3645fbed0a3f8a942",
+"work": "onsite",
+"cat": "drawings",
+"title": "مطلوب مهندسين معماريين (دفعة 2024 و2025)",
+"summary": "إجادة العمل على Photoshop - 3ds Max – AutoCAD – Lumion.. • امتلاك حس تصميمي جيد والقدرة على تطوير وإخراج الأفكار بشكل احترافي.. • الإلمام بأدوات وتقنيات AI الحديثة والقدرة على توظيفها في تطوير جودة العمل وتسريع مراحل الإنتاج.. • امتلاك مهارات التفكير والتحليل…",
+"url": "https://t.me/Jop_opportunities_for_engineers1/27138",
+"origin": "",
+"source": "@Jop_opportunities_for_engineers1",
+"facts": [
+"القاهرة الكبرى"
+],
+"region": "cairo",
+"posted": "2026-12-22T10:55:47+00:00",
+"exact": true
+},
+{
 "id": "tg-c518521c1985f06a2b0d96aa6cc4ba142c50aff1f9b264605c464547d49bc6fc",
 "key": "tg:c518521c1985f06a2b0d96aa6cc4ba142c50aff1f9b264605c464547d49bc6fc",
 "work": "onsite",
@@ -150,6 +337,23 @@
 ],
 "region": "cairo",
 "posted": "2026-12-21T14:07:06+00:00",
+"exact": true
+},
+{
+"id": "tg-fe1032c4cd5de0b33f36ec19145d54af8c12f2d08c07caf4c5466d00fb8d9256",
+"key": "tg:fe1032c4cd5de0b33f36ec19145d54af8c12f2d08c07caf4c5466d00fb8d9256",
+"work": "onsite",
+"cat": "drawings",
+"title": "مطلوب مهندس مكتب فني معماري",
+"summary": "الشركة الدولية للتجارة والإنشاء (اتاك) – مدينة نصر • المطلوب: • بكالوريوس هندسة معمارية • خبرة من 2 إلى 5 سنوات مكتب فني في شركة مقاولات • إعداد الرسومات التنفيذية (Shop Drawings) وحصر الكميات والمستخلصات • إجادة AutoCAD – ومعرفة Revit ميزة • خبرة في حمامات…",
+"url": "https://t.me/Jop_opportunities_for_engineers1/27131",
+"origin": "",
+"source": "@Jop_opportunities_for_engineers1",
+"facts": [
+"القاهرة الكبرى"
+],
+"region": "cairo",
+"posted": "2026-12-21T13:21:33+00:00",
 "exact": true
 },
 {
