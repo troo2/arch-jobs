@@ -1,11 +1,30 @@
 {
-"updated": "2026-12-28T20:01:07+00:00",
+"updated": "2026-12-28T20:04:31+00:00",
 "problems": [],
-"linkedin_turn": 6,
+"linkedin_turn": 8,
 "rejected": [
 "li:4506690778"
 ],
 "jobs": [
+{
+"id": "li-4506636625",
+"key": "li:4506636625",
+"work": "onsite",
+"cat": "drawings",
+"title": "Draftsman Senior Specialist",
+"summary": "Job Title : Draftsman Senior Specialist Sector: Elsewedy Electric Infrastructure. Department: Engineering Dept. Job Location: HQ-New Cairo Responsibilities: Prepare detailed technical drawings, plans, and diagrams using computer-aided design (CAD) software…",
+"url": "https://www.linkedin.com/jobs/view/4506636625",
+"origin": "",
+"source": "LinkedIn",
+"facts": [
+"ELSEWEDY ELECTRIC",
+"New Cairo, Cairo, Egypt",
+"Full-time"
+],
+"region": "cairo",
+"posted": "2026-12-28T20:04:26+00:00",
+"exact": false
+},
 {
 "id": "li-4506808874",
 "key": "li:4506808874",
@@ -490,23 +509,6 @@
 ],
 "region": "",
 "posted": "2026-12-24T15:42:53+00:00",
-"exact": true
-},
-{
-"id": "tg-98022b8383db4f9ec4d246534cfc5c2d127e459847e93683607d7c44ac118389",
-"key": "tg:98022b8383db4f9ec4d246534cfc5c2d127e459847e93683607d7c44ac118389",
-"work": "onsite",
-"cat": "interior",
-"title": "(Execution & Interior Fit-out)",
-"summary": "Position: Finishing Site Engineer • Working Hours: Full-time | Experience: 2–4 years • Location : New Cairo • Bachelors / college degree in Architecture or equivalent • (AutoCAD is must and Microsoft office ) • Preferred: Nasr City and New Cairo residents,…",
-"url": "https://t.me/Engineering_Jobs19/35370",
-"origin": "",
-"source": "@Engineering_Jobs19",
-"facts": [
-"القاهرة الكبرى"
-],
-"region": "cairo",
-"posted": "2026-12-23T20:03:01+00:00",
 "exact": true
 }
 ]
