@@ -12,7 +12,7 @@ from pathlib import Path
 import bot
 import filters
 
-KEEP_DAYS = 14
+KEEP_DAYS = 5
 HOURS = 48
 
 
@@ -41,7 +41,7 @@ class Collector(bot.Bot):
 def update(path):
     old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"jobs": [], "rejected": []}
     cfg = json.loads((bot.HERE / "config.json").read_text(encoding="utf-8"))
-    cfg.update(max_age_hours=HOURS, linkedin_searches_per_round=4, linkedin_details_per_round=8)
+    cfg.update(max_age_hours=HOURS, site_max_age_hours=KEEP_DAYS * 24, linkedin_searches_per_round=4, linkedin_details_per_round=8)
     # Sites that refuse the machine this runs on, so it does not keep asking them.
     for name in filter(None, os.environ.get("SKIP_SOURCES", "").split(",")):
         cfg[name] = False

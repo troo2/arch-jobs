@@ -1,5 +1,5 @@
 import json
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import pytest
@@ -9,7 +9,7 @@ import filters
 import sources
 
 CFG = json.loads((Path(__file__).parent / "config.json").read_text(encoding="utf-8"))
-CFG["linkedin_enabled"] = True
+CFG["linkedin_enabled"] = CFG["mostaql"] = True
 
 
 NOW = datetime.now(timezone.utc).isoformat()
@@ -223,7 +223,11 @@ def test_site_update_merges(tmp_path, monkeypatch):
     out = tmp_path / "jobs.json"
     update_site.update(out)
     first = json.loads(out.read_text(encoding="utf-8"))
-    assert len(first["jobs"]) == 4 and not first["problems"]
-    assert len({j["id"] for j in first["jobs"]}) == 4
+    assert len(first["jobs"]) == 3 and not first["problems"]
+    assert len({j["id"] for j in first["jobs"]}) == 3
+    first["jobs"].append({**first["jobs"][0], "id": "old", "key": "old", "title": "old", "posted": (
+        datetime.now(timezone.utc) - timedelta(days=5, hours=1)).isoformat()})
+    out.write_text(json.dumps(first), encoding="utf-8")
+    first["jobs"].pop()  # older than five days, so the next update removes it
     update_site.update(out)
     assert [j["id"] for j in json.loads(out.read_text(encoding="utf-8"))["jobs"]] == [j["id"] for j in first["jobs"]]

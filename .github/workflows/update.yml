@@ -26,7 +26,7 @@ jobs:
       - run: pip install -q -r requirements.txt
       - run: python update_site.py site/jobs.json
         env:
-          SKIP_SOURCES: mostaql,khamsat
+          SKIP_SOURCES: khamsat
       - name: Save the job list
         run: |
           git config user.name "github-actions[bot]"

@@ -1,9 +1,26 @@
 {
-"updated": "2026-12-28T13:04:02+00:00",
+"updated": "2026-12-28T13:22:16+00:00",
 "problems": [],
 "linkedin_turn": 0,
 "rejected": [],
 "jobs": [
+{
+"id": "tg-a507b09034d7c782599f7afed6df70c05f58f0edbf6a2a89aec82385d5c3ba78",
+"key": "tg:a507b09034d7c782599f7afed6df70c05f58f0edbf6a2a89aec82385d5c3ba78",
+"work": "onsite",
+"cat": "drawings",
+"title": "مطلوب مهندس معماري (موقع) للعمل بشركة تشطيبات كبرى بالمقطم",
+"summary": "للتقديم يرجى إرسال الcv على الواتس اب فقط على رقم ( 01222356977 )",
+"url": "https://t.me/Engineering_Jobs19/35422",
+"origin": "",
+"source": "@Engineering_Jobs19",
+"facts": [
+"القاهرة الكبرى"
+],
+"region": "cairo",
+"posted": "2026-12-28T13:11:09+00:00",
+"exact": true
+},
 {
 "id": "tg-93790d5d479d41c4f4a631b82c65e9029392e04648b58ea88a3f851d918cf1a2",
 "key": "tg:93790d5d479d41c4f4a631b82c65e9029392e04648b58ea88a3f851d918cf1a2",
@@ -36,34 +53,6 @@
 ],
 "region": "",
 "posted": "2026-12-28T10:34:43+00:00",
-"exact": true
-},
-{
-"id": "mostaql-1301382",
-"key": "مستقل:1301382",
-"work": "freelance",
-"cat": "interior",
-"title": "مطلوب مهندس معماري محترف لتصميم شاليه",
-"summary": "هل أنت مهندس معماري محترف يمتلك حسا فنيا عاليا وقدرة على تقديم أفكار معمارية مبتكرة ومميزة نبحث عنك لتصميم شالية في منتجع سياحي فاخر يشمل : التصميم المعماري والواجهات الخارجية. التصميم الداخلي (Interior Design). تصميم وتنسيق المواقع الخارجية (Landscape…",
-"url": "https://mostaql.com/project/1301382",
-"source": "مستقل",
-"facts": [],
-"region": "",
-"posted": "2026-12-28T09:57:46+00:00",
-"exact": true
-},
-{
-"id": "mostaql-1301326",
-"key": "مستقل:1301326",
-"work": "freelance",
-"cat": "interior",
-"title": "تصميم ديكور مودرن مبتكر مع التنفيذ",
-"summary": "نمط التصميم المطلوب: مودرن حديث (Modern / Contemporary) يتسم بالبساطة، الفخامة، استغلال المساحات، وحلول الإضاءة المبتكرة. المساحات المطلوبة :سيتم ذكر التفاصيل عند التواصل. نطاق العمل المطلوب: التصميم ثلاثي الأبعاد (3D Visualization): لقطات واقعية عالية الجودة…",
-"url": "https://mostaql.com/project/1301326",
-"source": "مستقل",
-"facts": [],
-"region": "",
-"posted": "2026-12-28T06:12:18+00:00",
 "exact": true
 },
 {
@@ -101,34 +90,6 @@
 "exact": true
 },
 {
-"id": "mostaql-1301238",
-"key": "مستقل:1301238",
-"work": "freelance",
-"cat": "drawings",
-"title": "رسومات تنفيذية تفصيلية لثلاثة قطع أثاث خشبى بمواصفات وقياسات محددة",
-"summary": "اريد مهندس ذو خبرة فى مجال الاثاث الخشبى و النجارة يقوم بتنفيذ ثلاثة رسومات تنفيذية تفصيلية shop drawing على برنامج AutoCAD لثلاثة قطع اثاث خشبى عبارة عن كونسول و ترابيزة و كرسي القطع مرفق معها صورة واقعية و توصيف للخامات بالانجليزية و مقاسات محددة المطلوب…",
-"url": "https://mostaql.com/project/1301238",
-"source": "مستقل",
-"facts": [],
-"region": "",
-"posted": "2026-12-27T13:43:41+00:00",
-"exact": true
-},
-{
-"id": "mostaql-1301193",
-"key": "مستقل:1301193",
-"work": "freelance",
-"cat": "interior",
-"title": "عمل مخططات تنفيذية لتصميم جاهز",
-"summary": "مخططات اثاث وديكور وسقف وارضيات وانارة وجدول كميات لتصميم جاهز",
-"url": "https://mostaql.com/project/1301193",
-"source": "مستقل",
-"facts": [],
-"region": "",
-"posted": "2026-12-27T09:21:38+00:00",
-"exact": true
-},
-{
 "id": "tg-f2bb035ce17a4eab0e0b3663a2d26df4e7d02c950d03cdf4fce5c1805e5a0cba",
 "key": "tg:f2bb035ce17a4eab0e0b3663a2d26df4e7d02c950d03cdf4fce5c1805e5a0cba",
 "work": "onsite",
@@ -142,48 +103,6 @@
 ],
 "region": "cairo",
 "posted": "2026-12-27T07:46:43+00:00",
-"exact": true
-},
-{
-"id": "mostaql-1301152",
-"key": "مستقل:1301152",
-"work": "freelance",
-"cat": "drawings",
-"title": "إعداد تصميم 3D مع مخطط تنفيذي",
-"summary": "تصميم 3D مع مخطط تنفيذي لمساحة مجلس و سفرة ومكتب ومنطقة استقبال بطراز كلاسيكي خشبي",
-"url": "https://mostaql.com/project/1301152",
-"source": "مستقل",
-"facts": [],
-"region": "",
-"posted": "2026-12-27T06:35:00+00:00",
-"exact": true
-},
-{
-"id": "mostaql-1301081",
-"key": "مستقل:1301081",
-"work": "freelance",
-"cat": "drawings",
-"title": "مخطط معماري",
-"summary": "السلام عليكم مطلوب مخطط معماري مخطط الفرش تفصيلي لا يمانع من اعطائنا افكار ورجاء ذكر الي راح تقدمه",
-"url": "https://mostaql.com/project/1301081",
-"source": "مستقل",
-"facts": [],
-"region": "",
-"posted": "2026-12-26T17:23:40+00:00",
-"exact": true
-},
-{
-"id": "mostaql-1301019",
-"key": "مستقل:1301019",
-"work": "freelance",
-"cat": "drawings",
-"title": "تصميم لاندسكيب وحديقة منزلية متكاملة",
-"summary": "تفاصيل المشروع: أبحث عن مهندس معماري أو مصمم حدائق (Landscape Designer) محترف لتصميم حديقة خارجية متكاملة لفناء منزل قائم، تجمع بين الجمالية والعملية وتراعي طبيعة المناخ الحار. وصف الوضع القائم للموقع (كما يظهر في الفيديو المرفق): الأرضيات: جزء من الفناء…",
-"url": "https://mostaql.com/project/1301019",
-"source": "مستقل",
-"facts": [],
-"region": "",
-"posted": "2026-12-26T13:04:38+00:00",
 "exact": true
 },
 {
@@ -218,6 +137,40 @@
 ],
 "region": "cairo",
 "posted": "2026-12-26T06:37:30+00:00",
+"exact": true
+},
+{
+"id": "Freelancer-40883630",
+"key": "Freelancer:40883630",
+"work": "freelance",
+"cat": "drawings",
+"title": "AutoCAD Site & Grading Plans",
+"summary": "I need accurate 2D and 3D AutoCAD drafting support for civil and structural engineering work, with the main focus on site and grading plans. I will provide a PDF plan or scanned drawing as the source information. The plans must clearly include existing ground…",
+"url": "https://www.freelancer.com/projects/2d-drafting/AutoCAD-Site-Grading-Plans",
+"origin": "",
+"source": "Freelancer",
+"facts": [
+"250-750 USD"
+],
+"region": "",
+"posted": "2026-12-25T23:34:49+00:00",
+"exact": true
+},
+{
+"id": "Freelancer-40883412",
+"key": "Freelancer:40883412",
+"work": "freelance",
+"cat": "interior",
+"title": "Architectural Freelancer for 3D Modeling",
+"summary": "As a freelance architect, I'm seeking an experienced professional in the architectural field to assist me with various tasks related to 3D modeling, design concept development, and construction documentation. Key Responsibilities: - 3D Modeling and Rendering:…",
+"url": "https://www.freelancer.com/projects/3d-modelling/Architectural-Freelancer-for-Modeling",
+"origin": "",
+"source": "Freelancer",
+"facts": [
+"250-750 USD"
+],
+"region": "",
+"posted": "2026-12-25T20:53:45+00:00",
 "exact": true
 },
 {
@@ -272,122 +225,37 @@
 "exact": true
 },
 {
-"id": "tg-10a0ccc4601c99b3279da823dcaa1170ea7b589a3843131f59885debe6fe5178",
-"key": "tg:10a0ccc4601c99b3279da823dcaa1170ea7b589a3843131f59885debe6fe5178",
-"work": "onsite",
+"id": "Freelancer-40880909",
+"key": "Freelancer:40880909",
+"work": "freelance",
 "cat": "drawings",
-"title": "مطلوب مهندس/ة مكتب فني معماري – تشطيبات",
-"summary": "مطلوب مهندس/ة مكتب فني معماري للانضمام لفريق العمل في مدينة بدر. • المتطلبات والمهام: • خبرة من 2 إلى 3 سنوات في مجال التشطيبات. • متابعة الأعمال بالمواقع حسب احتياج المشروع. • حصر الكميات وإعداد المقايسات. • إعداد ورسم لوحات 2D التنفيذية (Shop Drawings). •…",
-"url": "https://t.me/Jop_opportunities_for_engineers1/27143",
+"title": "Luxury Home Exterior Visualization",
+"summary": "I need a high-quality exterior visualization for a new build or renovation concept. The design should present a luxury contemporary house with full exterior views, including the surrounding landscape. Please create realistic house elevations and an engaging…",
+"url": "https://www.freelancer.com/projects/3d-visualization/Luxury-Home-Exterior-Visualization",
 "origin": "",
-"source": "@Jop_opportunities_for_engineers1",
+"source": "Freelancer",
 "facts": [
-"القاهرة الكبرى"
-],
-"region": "cairo",
-"posted": "2026-12-23T08:23:54+00:00",
-"exact": true
-},
-{
-"id": "tg-cdb28959d86e4974635da285a5f614add1a718d2beaeb04c6523dee6262188d3",
-"key": "tg:cdb28959d86e4974635da285a5f614add1a718d2beaeb04c6523dee6262188d3",
-"work": "onsite",
-"cat": "interior",
-"title": "مهندس موقع تشطيبات (تنفيذ وديكور)",
-"summary": "المنصب: مهندس موقع تشطيبات (Site Finishing Engineer) • ساعات العمل: دوام كامل سنوات الخبرة: من 3 إلى 5 سنوات المهام والمسؤوليات:الإشراف على التنفيذ: متابعة جميع بنود التشطيبات الداخلية والخارجية بالموقع. • استلام الأعمال بدقة وضمان مطابقتها للمواصفات الفنية.…",
-"url": "https://t.me/Engineering_Jobs19/35350",
-"origin": "",
-"source": "@Engineering_Jobs19",
-"facts": [
-"القاهرة الكبرى"
-],
-"region": "cairo",
-"posted": "2026-12-22T19:51:27+00:00",
-"exact": true
-},
-{
-"id": "tg-ecc3911baa7eb86457ef4048f8bfcd56e4a2d8e40e804cd3645fbed0a3f8a942",
-"key": "tg:ecc3911baa7eb86457ef4048f8bfcd56e4a2d8e40e804cd3645fbed0a3f8a942",
-"work": "onsite",
-"cat": "drawings",
-"title": "مطلوب مهندسين معماريين (دفعة 2024 و2025)",
-"summary": "إجادة العمل على Photoshop - 3ds Max – AutoCAD – Lumion.. • امتلاك حس تصميمي جيد والقدرة على تطوير وإخراج الأفكار بشكل احترافي.. • الإلمام بأدوات وتقنيات AI الحديثة والقدرة على توظيفها في تطوير جودة العمل وتسريع مراحل الإنتاج.. • امتلاك مهارات التفكير والتحليل…",
-"url": "https://t.me/Jop_opportunities_for_engineers1/27138",
-"origin": "",
-"source": "@Jop_opportunities_for_engineers1",
-"facts": [
-"القاهرة الكبرى"
-],
-"region": "cairo",
-"posted": "2026-12-22T10:55:47+00:00",
-"exact": true
-},
-{
-"id": "tg-c518521c1985f06a2b0d96aa6cc4ba142c50aff1f9b264605c464547d49bc6fc",
-"key": "tg:c518521c1985f06a2b0d96aa6cc4ba142c50aff1f9b264605c464547d49bc6fc",
-"work": "onsite",
-"cat": "interior",
-"title": "(متخصصة في صناعة الأثاث والديكور اليدوي بالأخشاب الطبيعية)",
-"summary": "مطلوب مهندس تشغيل لورشة الأثاث اليدوي بالأخشاب الطبيعية. • الشروط والمؤهلات والمهام المطلوبة: • خريج كلية الفنون التطبيقية أو الفنون الجميلة أو الهندسة المعمارية – قسم ديكور. • خبرة مثبتة لا تقل عن 5 سنوات في صناعة الأثاث اليدوي بالأخشاب الطبيعية، وليس…",
-"url": "https://t.me/Jop_opportunities_for_engineers1/27132",
-"origin": "",
-"source": "@Jop_opportunities_for_engineers1",
-"facts": [
-"القاهرة الكبرى"
-],
-"region": "cairo",
-"posted": "2026-12-21T14:07:06+00:00",
-"exact": true
-},
-{
-"id": "tg-fe1032c4cd5de0b33f36ec19145d54af8c12f2d08c07caf4c5466d00fb8d9256",
-"key": "tg:fe1032c4cd5de0b33f36ec19145d54af8c12f2d08c07caf4c5466d00fb8d9256",
-"work": "onsite",
-"cat": "drawings",
-"title": "مطلوب مهندس مكتب فني معماري",
-"summary": "الشركة الدولية للتجارة والإنشاء (اتاك) – مدينة نصر • المطلوب: • بكالوريوس هندسة معمارية • خبرة من 2 إلى 5 سنوات مكتب فني في شركة مقاولات • إعداد الرسومات التنفيذية (Shop Drawings) وحصر الكميات والمستخلصات • إجادة AutoCAD – ومعرفة Revit ميزة • خبرة في حمامات…",
-"url": "https://t.me/Jop_opportunities_for_engineers1/27131",
-"origin": "",
-"source": "@Jop_opportunities_for_engineers1",
-"facts": [
-"القاهرة الكبرى"
-],
-"region": "cairo",
-"posted": "2026-12-21T13:21:33+00:00",
-"exact": true
-},
-{
-"id": "tg-10826802995abb0d62006d8daa706912c470ac99df606d35a25afc7f434de9d2",
-"key": "tg:10826802995abb0d62006d8daa706912c470ac99df606d35a25afc7f434de9d2",
-"work": "onsite",
-"cat": "interior",
-"title": "Interior Designer",
-"summary": "Technical Designer • WHAT WE OFFER: • Attractive Salary Packages • Exciting Projects & New Challenges • Professional Growth Opportunities • A Dynamic and Creative Work Environment • Think you've got what it takes? • Let's create something extraordinary…",
-"url": "https://t.me/Jop_opportunities_for_engineers1/27129",
-"origin": "",
-"source": "@Jop_opportunities_for_engineers1",
-"facts": [
-"المكان مش مكتوب"
+"250-750 USD"
 ],
 "region": "",
-"posted": "2026-12-21T08:19:07+00:00",
+"posted": "2026-12-23T16:05:07+00:00",
 "exact": true
 },
 {
-"id": "tg-a1a6255e49cdf8a761d83f6bd00afb57ea51b9acb0755137b054dd773a13a5a9",
-"key": "tg:a1a6255e49cdf8a761d83f6bd00afb57ea51b9acb0755137b054dd773a13a5a9",
-"work": "onsite",
-"cat": "interior",
-"title": "If you're passionate about interior design, curious about materials and finishes, and eager to learn and grow, this…",
-"summary": "Feel free to apply or share with someone who might be a good fit! 🤍 • Wishing the team all the best!",
-"url": "https://t.me/Jop_opportunities_for_engineers1/27127",
+"id": "Freelancer-40880755",
+"key": "Freelancer:40880755",
+"work": "freelance",
+"cat": "drawings",
+"title": "Wedding Hall Acoustic Design Study",
+"summary": "Architectural acoustics study and sound treatment design for a concrete-domed circular wedding hall. Remote design study for approximately 900 m², 15 m height, and typical 300 / maximum 400 guest scenarios. Scope: build an editable 3D acoustic model from…",
+"url": "https://www.freelancer.com/projects/acoustical-engineering/Wedding-Hall-Acoustic-Design-Study",
 "origin": "",
-"source": "@Jop_opportunities_for_engineers1",
+"source": "Freelancer",
 "facts": [
-"المكان مش مكتوب"
+"250-500 USD"
 ],
 "region": "",
-"posted": "2026-12-21T08:05:47+00:00",
+"posted": "2026-12-23T14:01:58+00:00",
 "exact": true
 }
 ]

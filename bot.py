@@ -157,7 +157,8 @@ class Bot:
             text = f"{p['title']}\n{p['text']}"
             cat = filters.category(text, self.cfg, extra_words)
             other_field = filters.has_any(filters.normalize(p["title"]), self.cfg["other_field_words"])
-            if cat and not other_field and sources.is_recent(p["date"], self.cfg["max_age_hours"]):
+            if cat and not other_field and sources.is_recent(
+                    p["date"], self.cfg.get("site_max_age_hours", self.cfg["max_age_hours"])):
                 budget = f"💰 {p['budget']}" if p.get("budget") else ""
                 self.queue(f"{name}:{p['id']}", (cat, "freelance"), name, p["title"],
                            filters.shorten(p["text"], 260), p["url"], budget, posted=p["date"])
