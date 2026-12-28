@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T14:07:14+00:00",
+"updated": "2026-12-28T18:00:22+00:00",
 "problems": [
 "LinkedIn: الموقع رد بكود 429"
 ],
@@ -8,6 +8,44 @@
 "li:4506690778"
 ],
 "jobs": [
+{
+"id": "li-4505020225",
+"key": "li:4505020225",
+"work": "onsite",
+"cat": "interior",
+"title": "TECHNICAL SHOP DRAWING ENGINEER – INTERIOR DESIGN AND FIT-OUT",
+"summary": "🌟 We're Hiring: Technical Shop Drawing Engineer – Interior Design & Fit-Out 🏢 OIA Interior Design & Fit-Out 📍 Location: El Shorouk City, Cairo, Egypt (On-site) 🕒 Employment Type: Full-Time 🗣 Languages: Arabic & English 💰 Salary: Competitive package based on…",
+"url": "https://www.linkedin.com/jobs/view/4505020225",
+"origin": "",
+"source": "LinkedIn",
+"facts": [
+"OIA",
+"El Sherouk, Cairo, Egypt",
+"Full-time"
+],
+"region": "cairo",
+"posted": "2026-12-28T18:00:16+00:00",
+"exact": false
+},
+{
+"id": "li-4505016456",
+"key": "li:4505016456",
+"work": "onsite",
+"cat": "interior",
+"title": "TECHNICAL SHOP DRAWING ENGINEER (INTERIOR)",
+"summary": "🌟 We're Hiring: Technical Shop Drawing Engineer (Interior) 🏢 Archpix Engineering Consultants 📍 Location: El Shorouk City, Cairo, Egypt (On-site) 🕒 Employment Type: Full-Time 🗣️ Languages: Arabic & English 💰 Salary: Competitive package based on experience 🔹…",
+"url": "https://www.linkedin.com/jobs/view/4505016456",
+"origin": "",
+"source": "LinkedIn",
+"facts": [
+"Archpix Engineering Consultants",
+"El Sherouk, Cairo, Egypt",
+"Full-time"
+],
+"region": "cairo",
+"posted": "2026-12-28T18:00:11+00:00",
+"exact": false
+},
 {
 "id": "li-4448847842",
 "key": "li:4448847842",
@@ -433,40 +471,6 @@
 ],
 "region": "cairo",
 "posted": "2026-12-23T20:03:01+00:00",
-"exact": true
-},
-{
-"id": "tg-a023884f280ab7b109123b94e3d462a890ad2f7473f904f734bb003062da9bd7",
-"key": "tg:a023884f280ab7b109123b94e3d462a890ad2f7473f904f734bb003062da9bd7",
-"work": "onsite",
-"cat": "drawings",
-"title": "Junior Architect Design Engineer",
-"summary": "Code: (JAD-50) • Experience: (2-5) Years of experience • Revit is a must. • Hospitality experience is preferred. • 2. Senior Architect Design Engineer • Code: (SAD-51) • Experience: (6-8) Years of experience • Revit is a must. • Hospitality experience is…",
-"url": "https://t.me/engob_eg/22401",
-"origin": "",
-"source": "@engob_eg",
-"facts": [
-"المكان مش مكتوب"
-],
-"region": "",
-"posted": "2026-12-23T16:21:50+00:00",
-"exact": true
-},
-{
-"id": "Freelancer-40880909",
-"key": "Freelancer:40880909",
-"work": "freelance",
-"cat": "drawings",
-"title": "Luxury Home Exterior Visualization",
-"summary": "I need a high-quality exterior visualization for a new build or renovation concept. The design should present a luxury contemporary house with full exterior views, including the surrounding landscape. Please create realistic house elevations and an engaging…",
-"url": "https://www.freelancer.com/projects/3d-visualization/Luxury-Home-Exterior-Visualization",
-"origin": "",
-"source": "Freelancer",
-"facts": [
-"250-750 USD"
-],
-"region": "",
-"posted": "2026-12-23T16:05:07+00:00",
 "exact": true
 }
 ]
