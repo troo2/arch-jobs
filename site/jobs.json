@@ -1,11 +1,30 @@
 {
-"updated": "2026-12-28T13:35:34+00:00",
+"updated": "2026-12-28T13:36:40+00:00",
 "problems": [
 "LinkedIn: الموقع رد بكود 429"
 ],
 "linkedin_turn": 0,
 "rejected": [],
 "jobs": [
+{
+"id": "li-4506815340",
+"key": "li:4506815340",
+"work": "onsite",
+"cat": "interior",
+"title": "Junior Interior Designer",
+"summary": "Job Summary We are seeking a creative and detail-oriented Interior Designer to join our team. The ideal candidate will be responsible for developing design concepts, producing high-quality visuals, and collaborating with clients and technical teams to bring…",
+"url": "https://www.linkedin.com/jobs/view/4506815340",
+"origin": "",
+"source": "LinkedIn",
+"facts": [
+"Project C",
+"Qesm El Sheikh Zaid, Al Jizah, Egypt",
+"Full-time"
+],
+"region": "cairo",
+"posted": "2026-12-28T13:36:35+00:00",
+"exact": false
+},
 {
 "id": "tg-a507b09034d7c782599f7afed6df70c05f58f0edbf6a2a89aec82385d5c3ba78",
 "key": "tg:a507b09034d7c782599f7afed6df70c05f58f0edbf6a2a89aec82385d5c3ba78",
@@ -22,6 +41,78 @@
 "region": "cairo",
 "posted": "2026-12-28T13:11:09+00:00",
 "exact": true
+},
+{
+"id": "li-4506648219",
+"key": "li:4506648219",
+"work": "onsite",
+"cat": "interior",
+"title": "Interior Design Sales",
+"summary": "Company Description: A reputable furniture brand specializing in Kitchen and Closet Design Qualification: Experience in Closet and Kitchen Design is a Must. Skilled Knowledge of SketchUp is a Must. AutoCAD is a Plus. Strong Sales Engineering and Technical…",
+"url": "https://www.linkedin.com/jobs/view/4506648219",
+"source": "LinkedIn",
+"facts": [
+"Ready to Work? We’re Hiring Immediately",
+"New Cairo, Cairo, Egypt",
+"Full-time"
+],
+"region": "cairo",
+"posted": "2026-12-28T12:19:41+00:00",
+"exact": false
+},
+{
+"id": "li-4504794216",
+"key": "li:4504794216",
+"work": "onsite",
+"cat": "interior",
+"title": "Senior Interior Design Engineer",
+"summary": "Algihaz is one of Saudi Arabia's leading engineering, procurement, and construction (EPC) companies, Algihaz contracting has been delivering engineering design and construction excellence in infrastructure and essential services for over 45 years. We Are…",
+"url": "https://www.linkedin.com/jobs/view/4504794216",
+"source": "LinkedIn",
+"facts": [
+"Algihaz Holding",
+"Cairo, Egypt",
+"Full-time"
+],
+"region": "cairo",
+"posted": "2026-12-28T11:56:23+00:00",
+"exact": false
+},
+{
+"id": "li-4506679486",
+"key": "li:4506679486",
+"work": "onsite",
+"cat": "interior",
+"title": "Interior Designer",
+"summary": "We're Hiring | Interior Design Engineer – Owner's Representative (Hospitality) We are a hospitality and tourism investment company delivering hotel and resort renovations in Cairo, the Red Sea, and South Sinai. We are looking for an architect/interior…",
+"url": "https://www.linkedin.com/jobs/view/4506679486",
+"source": "LinkedIn",
+"facts": [
+"Investment Institute",
+"Cairo, Egypt",
+"Full-time"
+],
+"region": "cairo",
+"posted": "2026-12-28T11:56:18+00:00",
+"exact": false
+},
+{
+"id": "li-4506652311",
+"key": "li:4506652311",
+"work": "onsite",
+"cat": "interior",
+"title": "Intermediate Interior Designer (Zamalek, Cairo)",
+"summary": "Description Talent 360 is hiring an Interior designer to join our team. This is a full-time job opportunity for someone who is proactive, and results-driven. About The Role As an Intermediate Interior Designer at Talent 360, you will be responsible for…",
+"url": "https://www.linkedin.com/jobs/view/4506652311",
+"source": "LinkedIn",
+"facts": [
+"The HR Game",
+"Qesm El Zamalek, Cairo, Egypt",
+"Full-time"
+],
+"region": "cairo",
+"posted": "2026-12-28T11:56:12+00:00",
+"exact": false
 },
 {
 "id": "tg-93790d5d479d41c4f4a631b82c65e9029392e04648b58ea88a3f851d918cf1a2",

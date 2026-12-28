@@ -73,7 +73,7 @@ def technical_line(text, cfg):
     mention AutoCAD or an architecture degree, so those lines do not count."""
     for line in text.splitlines():
         t = normalize(line)
-        if len(t) <= 100 and has_any(t, cfg["technical_job_words"]) and not has_any(
+        if len(t) <= 100 and t.count("#") < 2 and has_any(t, cfg["technical_job_words"]) and not has_any(
                 t, cfg["requirement_words"] + cfg["other_field_words"]):
             return line
     return None
