@@ -4,5 +4,6 @@
 
 - `config.json`: الكلمات والأماكن والقنوات والمصادر.
 - `sources.py` بيقرا المواقع، `filters.py` بيختار المناسب، `update_site.py` بيحدّث `site/jobs.json`.
+- مستقل وخمسات مش بيردّوا على سيرفرات GitHub، فبيتحدّثوا من جهاز تاني بـ `python update_site.py site/jobs.json`.
 - `bot.py`: نفس البحث كبوت تليجرام (اختياري).
 - لينكدان مقفول (`linkedin_enabled`)، لأن شروطه بتمنع جمع إعلاناته آلياً.

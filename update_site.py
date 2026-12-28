@@ -3,6 +3,7 @@
 Usage: python3 update_site.py path/to/jobs.json
 """
 import json
+import os
 import re
 import sys
 from datetime import datetime, timedelta, timezone
@@ -40,6 +41,9 @@ def update(path):
     old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"jobs": [], "rejected": []}
     cfg = json.loads((bot.HERE / "config.json").read_text(encoding="utf-8"))
     cfg.update(max_age_hours=HOURS, linkedin_searches_per_round=4, linkedin_details_per_round=8)
+    # Sites that refuse the machine this runs on, so it does not keep asking them.
+    for name in filter(None, os.environ.get("SKIP_SOURCES", "").split(",")):
+        cfg[name] = False
     store = bot.Store(":memory:")
     store.set("linkedin_turn", old.get("linkedin_turn", 0))
     for j in old["jobs"]:
