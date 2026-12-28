@@ -30,10 +30,6 @@ article p{margin:4px 0;color:var(--soft);font-size:15px;overflow-wrap:anywhere}
 .a{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .a a{display:inline-flex;align-items:center;min-height:44px;padding:6px 18px;background:var(--red);color:var(--on);text-decoration:none;border-radius:4px;font-weight:600}
 .a button{border-color:var(--line)}
-#x{border-bottom:1.5px solid var(--ink);padding-bottom:20px;margin-bottom:20px}#x h2{font-size:20px;margin:0}#x p{margin:0;color:var(--soft);font-size:15px}
-#g div{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px}#g b{flex:0 0 92px;font-weight:600}
-#g a{display:inline-flex;align-items:center;min-height:44px;padding:4px 12px;border:1.5px solid var(--ink);border-radius:4px;color:var(--ink);text-decoration:none;font-size:15px}
-@media(max-width:600px){#g div{flex-wrap:nowrap;overflow-x:auto;padding:3px}#g a{flex:none}#g b{flex:0 0 76px}}
 #s{color:var(--soft);font-size:14px;margin:8px 0}
 #z{font-size:14px;color:var(--soft);margin:32px 0 8px;max-width:70ch}
 .e{text-align:center;padding:48px 0}
@@ -43,7 +39,7 @@ article p{margin:4px 0;color:var(--soft);font-size:15px;overflow-wrap:anywhere}
 <form id="f"><input id="q" type="search" placeholder="ابحث في الشغل" aria-label="ابحث في الشغل">
 <select id="c" aria-label="التخصص"><option value="">كل التخصصات</option><option value="drawings">رسومات معمارية</option><option value="interior">انتريور</option></select>
 <select id="r" aria-label="المكان"><option value="">كل الأماكن</option><option value="cairo">القاهرة الكبرى</option><option value="gulf">الخليج</option><option value="none">مش مكتوب</option></select></form></div></header>
-<main><section id="x"><h2>دوّر على السوشيال ميديا دلوقتي</h2><p>بوستات آخر شهر اللي جوجل لقاها على كل موقع، الأحدث الأول. الجروبات المقفولة مش بتظهر.</p><div id="g"></div></section><nav id="w" aria-label="نوع الشغل"></nav><nav id="t" aria-label="حالتي"></nav><p id="s" role="status"></p><div id="l"></div>
+<main><nav id="w" aria-label="نوع الشغل"></nav><nav id="t" aria-label="حالتي"></nav><p id="s" role="status"></p><div id="l"></div>
 <p id="z">الإعلانات متجمّعة تلقائياً من مواقعها الأصلية، فاتأكد من صاحب الإعلان قبل ما تبعت بياناتك، وماتدفعش فلوس مقابل شغل. علامات "احفظ" و"قدّمت" بتتحفظ في متصفحك بس.</p></main>
 <script>{
 const $=i=>document.getElementById(i),mk=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
@@ -79,9 +75,6 @@ function draw(){
   tabs($('t'),T,'t',v=>b.filter(j=>inTab(j,v)&&(!st.w||j.work===st.w)).length);
   const x=b.filter(j=>inTab(j,st.t)&&(!st.w||j.work===st.w)).sort((p,q)=>new Date(q.posted)-new Date(p.posted));
     $('l').replaceChildren(...(x.length?x.map(card):[mk('p','مفيش شغل بالاختيارات دي. جرّب تشيل فلتر.','e')]))}
-const Q={'انتريور':'"مطلوب مهندس ديكور" OR "مطلوب مهندسة ديكور" OR "مطلوب مصمم داخلي" OR "مطلوب انتريور"','معماري ومكتب فني':'"مطلوب مهندس معماري" OR "مطلوب معماري" OR "مهندس مكتب فني معماري"','فريلانس':'(فريلانس OR "فري لانس" OR freelance) (مطلوب OR محتاج) (ديكور OR انتريور OR معماري)','Hiring':'(hiring OR "we are looking for") ("interior designer" OR architect) (Cairo OR Egypt)'};
-const P={'فيسبوك':'site:facebook.com','انستجرام':'site:instagram.com',Threads:'(site:threads.com OR site:threads.net)'};
-$('g').append(...Object.entries(P).map(([n,site])=>{const d=mk('div');d.append(mk('b',n),...Object.entries(Q).map(([x,q])=>{const a=mk('a',x);a.href='https://www.google.com/search?tbs=qdr:m,sbd:1&q='+encodeURIComponent(site+' ('+q+')');a.target='_blank';a.rel='noopener';return a}));return d}));
 $('f').onsubmit=e=>e.preventDefault();$('c').value=st.c;$('r').value=st.r;
 $('q').oninput=e=>{st.q=e.target.value.trim().toLowerCase();draw()};
 for(const k of['c','r'])$(k).onchange=e=>{st[k]=e.target.value;keep();draw()};
