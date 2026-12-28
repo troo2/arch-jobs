@@ -1,10 +1,12 @@
 {
-"updated": "2026-12-28T13:44:49+00:00",
+"updated": "2026-12-28T13:51:19+00:00",
 "problems": [
 "LinkedIn: الموقع رد بكود 429"
 ],
-"linkedin_turn": 1,
-"rejected": [],
+"linkedin_turn": 2,
+"rejected": [
+"li:4506690778"
+],
 "jobs": [
 {
 "id": "li-4504794370",
