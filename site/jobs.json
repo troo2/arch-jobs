@@ -1,8 +1,6 @@
 {
-"updated": "2026-12-28T13:51:19+00:00",
-"problems": [
-"LinkedIn: الموقع رد بكود 429"
-],
+"updated": "2026-12-28T14:03:08+00:00",
+"problems": [],
 "linkedin_turn": 2,
 "rejected": [
 "li:4506690778"
@@ -372,23 +370,6 @@
 ],
 "region": "",
 "posted": "2026-12-23T16:05:07+00:00",
-"exact": true
-},
-{
-"id": "Freelancer-40880755",
-"key": "Freelancer:40880755",
-"work": "freelance",
-"cat": "drawings",
-"title": "Wedding Hall Acoustic Design Study",
-"summary": "Architectural acoustics study and sound treatment design for a concrete-domed circular wedding hall. Remote design study for approximately 900 m², 15 m height, and typical 300 / maximum 400 guest scenarios. Scope: build an editable 3D acoustic model from…",
-"url": "https://www.freelancer.com/projects/acoustical-engineering/Wedding-Hall-Acoustic-Design-Study",
-"origin": "",
-"source": "Freelancer",
-"facts": [
-"250-500 USD"
-],
-"region": "",
-"posted": "2026-12-23T14:01:58+00:00",
 "exact": true
 }
 ]

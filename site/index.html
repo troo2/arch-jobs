@@ -65,8 +65,8 @@ function card(j){
   const f=mk('div',null,'m');for(const x of j.facts)f.append(mk('span',x));a.append(f);
   const g=mk('div',null,'a');
   if(/^https:\/\//.test(j.url)){const l=mk('a','افتح على '+j.source);l.href=j.url;l.target='_blank';l.rel='noopener';g.append(l)}
-  const o=/^https:\/\/(?:www\.|m\.|web\.)?(facebook|instagram|threads|linkedin)\./.exec(j.origin||'');
-  if(o){const l=mk('a','البوست على '+{facebook:'فيسبوك',instagram:'انستجرام',threads:'Threads',linkedin:'لينكدان'}[o[1]]);l.href=j.origin;l.target='_blank';l.rel='noopener';g.append(l)}
+  const o=/^https:\/\/(?:www\.|m\.|web\.)?(facebook|instagram|threads|linkedin|lnkd|x)\./.exec(j.origin||'');
+  if(o){const l=mk('a','البوست على '+{facebook:'فيسبوك',instagram:'انستجرام',threads:'Threads',linkedin:'لينكدان',lnkd:'لينكدان',x:'X'}[o[1]]);l.href=j.origin;l.target='_blank';l.rel='noopener';g.append(l)}
   for(const[v,x]of[['saved','احفظ'],['applied','قدّمت'],['hidden','اخفي']]){const b=mk('button',x);b.type='button';b.setAttribute('aria-pressed',marks[j.id]===v);b.onclick=()=>mark(j.id,v);g.append(b)}
   a.append(g);return a}
 function draw(){

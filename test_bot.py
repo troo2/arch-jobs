@@ -59,6 +59,24 @@ def test_linkedin(title, place, kind, desc, want):
     assert filters.classify_linkedin(title, place, kind, desc, CFG) == want
 
 
+def test_shared_linkedin_post_is_read():
+    page = tg_page((7, "https://lnkd.in/p/abc")).replace("<time", '''<a class="tgme_widget_message_link_preview"
+        href="https://lnkd.in/p/abc"><div class="link_preview_title">Some Person | LinkedIn</div>
+        <div class="link_preview_description">We are hiring<br>Freelance Interior Designer</div></a><time''')
+    post = sources.parse_channel(page)[0]
+    assert "Some Person" not in post["text"]
+    assert filters.classify_ad(post["text"], CFG) == ("interior", "freelance")
+    assert filters.brief(post["text"], CFG)[0] == "Freelance Interior Designer"
+    assert filters.social_link(post["link"]) == "https://lnkd.in/p/abc"
+
+
+def test_channel_from_another_country():
+    ad = "مطلوب مهندس معماري"
+    assert filters.classify_ad(ad, CFG) == ("drawings", "onsite")
+    assert filters.classify_ad(ad, CFG, abroad=True) is None
+    assert filters.classify_ad(ad + " بالقاهرة", CFG, abroad=True) == ("drawings", "onsite")
+
+
 def test_clean_title():
     for raw in ("2\ufe0f\u20e3 مهندس معماري", "10- مهندس معماري", "📢 مهندس معماري", "1. مهندس معماري", "مهندس معماري"):
         assert filters.clean_title(raw) == "مهندس معماري"

@@ -135,12 +135,12 @@ class Bot:
     def from_channel(self, name, last_seen):
         posts = sources.telegram_posts(name, last_seen, self.cfg["max_age_hours"])
         for p in posts:
-            match = filters.classify_ad(p["text"], self.cfg)
+            match = filters.classify_ad(p["text"], self.cfg, abroad=name in self.cfg["abroad_channels"])
             if match:
                 # Keyed by text, so a job reposted in several channels arrives once.
                 key = "tg:" + hashlib.sha256(filters.normalize(p["text"]).encode()).hexdigest()
                 self.queue(key, match, f"@{name}", *filters.brief(p["text"], self.cfg), p["url"],
-                           self.place_note(p["text"], match[1]), posted=p["date"], origin=filters.social_link(p["text"]))
+                           self.place_note(p["text"], match[1]), posted=p["date"], origin=filters.social_link(f"{p['link']} {p['text']}"))
         if posts:
             self.store.run("UPDATE channels SET last_seen=? WHERE name=?", posts[-1]["num"], name)
 

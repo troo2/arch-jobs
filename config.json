@@ -3,6 +3,7 @@
   "linkedin_every_minutes": 10,
   "max_age_hours": 24,
   "telegram_channels": ["EngEg_com", "Engineering_Jobs19", "Engineers_Jobs", "Architecture_and_Design_Works_Eg", "engob_eg", "arabonlinework", "emaratijob", "qatarjo", "jobsandcoursesnew", "Jop_opportunities_for_engineers1", "remotejobss"],
+  "abroad_channels": ["Engineers_Jobs", "emaratijob", "qatarjo", "remotejobss"],
   "feeds": [],
   "mostaql": false,
   "khamsat": true,

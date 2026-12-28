@@ -65,8 +65,21 @@ def parse_channel(html):
         for br in m.select("br"):
             br.replace_with("\n")
         posts.append({"num": int(m["data-post"].split("/")[-1]), "date": parse_date(when["datetime"]),
-                      "url": "https://t.me/" + m["data-post"], "text": body[-1].get_text().strip() if body else ""})
+                      "url": "https://t.me/" + m["data-post"],
+                      "text": "\n".join(filter(None, [body[-1].get_text().strip() if body else "", preview_text(m)])),
+                      "link": (m.select_one("a.tgme_widget_message_link_preview") or {}).get("href", "")})
     return posts
+
+
+def preview_text(message):
+    """The text Telegram shows for a shared link, such as a LinkedIn post."""
+    link = message.select_one("a.tgme_widget_message_link_preview")
+    if not link:
+        return ""
+    title, body = (link.select_one(f".link_preview_{part}") for part in ("title", "description"))
+    social = re.search(r"linkedin|lnkd\.in|facebook|instagram|threads|//(?:www\.)?x\.com|twitter", link.get("href", ""))
+    # On social networks the title is the author's name, not the job.
+    return "\n".join(n.get_text().strip() for n in ((body,) if social else (title, body)) if n)
 
 
 def telegram_posts(channel, last_seen, max_age_hours, max_pages=20):

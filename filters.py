@@ -54,7 +54,7 @@ def onsite_ok(text, cfg):
     return region(text, cfg) in ("cairo", None)
 
 
-def classify_ad(text, cfg, need_hiring=True):
+def classify_ad(text, cfg, need_hiring=True, abroad=False):
     """(category, work) for a free-text ad, or None. Both kinds of work may be
     freelance, remote from anywhere, or on-site in Greater Cairo."""
     if need_hiring and not has_any(normalize(text), cfg["hiring_words"]):
@@ -65,7 +65,9 @@ def classify_ad(text, cfg, need_hiring=True):
     wanted = cat == "interior" or (cat and technical_line(text, cfg))
     if wanted and is_remote(text, cfg):
         return cat, "remote"
-    return (cat, "onsite") if wanted and onsite_ok(text, cfg) else None
+    # `abroad`: the channel covers another country, so an ad must say it is in Cairo.
+    ok = region(text, cfg) == "cairo" if abroad else onsite_ok(text, cfg)
+    return (cat, "onsite") if wanted and ok else None
 
 
 def technical_line(text, cfg):
@@ -119,7 +121,7 @@ def clean_title(line):
 
 def social_link(text):
     """The original post, when a channel reposts it from another network."""
-    m = re.search(r"https://(?:www\.|m\.|web\.)?(?:facebook|instagram|threads|linkedin)\.(?:com|net)/[^\s<>\"']+", text)
+    m = re.search(r"https://(?:www\.|m\.|web\.)?(?:(?:facebook|instagram|threads|linkedin|x)\.(?:com|net)|lnkd\.in)/[^\s<>\"']+", text)
     return m.group(0) if m else None
 
 
