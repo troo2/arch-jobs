@@ -1,0 +1,5 @@
+token.txt
+jobs.db
+__pycache__/
+.pytest_cache/
+.venv/
