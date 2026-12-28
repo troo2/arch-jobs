@@ -1,7 +1,7 @@
 name: Update site
 on:
   schedule:
-    - cron: "13,43 * * * *"
+    - cron: "11,41 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
