@@ -1,6 +1,8 @@
 {
-"updated": "2026-12-29T09:26:17+00:00",
-"problems": [],
+"updated": "2026-12-29T17:30:38+00:00",
+"problems": [
+"LinkedIn: الموقع رد بكود 429"
+],
 "linkedin_turn": 10,
 "rejected": [
 "li:4506690778",
@@ -12,6 +14,40 @@
 "li:4506356697"
 ],
 "jobs": [
+{
+"id": "Freelancer-40888548",
+"key": "Freelancer:40888548",
+"work": "freelance",
+"cat": "drawings",
+"title": "Building Bill of Quantities",
+"summary": "I need a detailed bill of quantities for a building or house project. I will provide architectural drawings and plans, structural drawings and plans, and a written list of required work and materials. Please take off the quantities accurately from the…",
+"url": "https://www.freelancer.com/projects/autocad/Building-Bill-Quantities",
+"origin": "",
+"source": "Freelancer",
+"facts": [
+"250-750 USD"
+],
+"region": "",
+"posted": "2026-12-29T15:00:38+00:00",
+"exact": true
+},
+{
+"id": "tg-1d1d663c6f340808615e78a24c8ef3344db8e67bbe196b01f1d095900b54fd60",
+"key": "tg:1d1d663c6f340808615e78a24c8ef3344db8e67bbe196b01f1d095900b54fd60",
+"work": "onsite",
+"cat": "interior",
+"title": "الخبرة في المقاولات والتشطيبات والتصميم الداخلي ميزة إضافية.",
+"summary": "📌 المهام الوظيفية • ▪️ البحث عن فرص بيع جديدة. • ▪️ متابعة العملاء والعروض الفنية والمالية. • ▪️ التنسيق مع الأقسام الفنية والتصميمية. • ▪️ متابعة التعاقدات وإتمام عمليات البيع. • 📩 إرسال الـCV عبر واتساب • https://wa.me/201027815358 • 📞 للاستفسار والاتصال •…",
+"url": "https://t.me/engob_eg/22418",
+"origin": "",
+"source": "@engob_eg",
+"facts": [
+"القاهرة الكبرى"
+],
+"region": "cairo",
+"posted": "2026-12-29T14:43:38+00:00",
+"exact": true
+},
 {
 "id": "tg-3ddad5ad7999dc075d7e9c3ab2d83ffc796b983fd310bab8f7ec5e424fa7481b",
 "key": "tg:3ddad5ad7999dc075d7e9c3ab2d83ffc796b983fd310bab8f7ec5e424fa7481b",
@@ -532,23 +568,6 @@
 ],
 "region": "",
 "posted": "2026-12-25T20:53:45+00:00",
-"exact": true
-},
-{
-"id": "tg-c2b5a1f79f7e56b69f804d7db90bfde856edf21b918a24f153ed20cb71f59601",
-"key": "tg:c2b5a1f79f7e56b69f804d7db90bfde856edf21b918a24f153ed20cb71f59601",
-"work": "onsite",
-"cat": "drawings",
-"title": "Architectural Technical Office Engineers.",
-"summary": "Mechanical Technical Office Engineers. • Electrical Technical Office Engineers. • Job Requirements & Responsibilities: • Minimum 5 years of relevant experience in construction projects. • Full knowledge of all Technical Office activities and procedures. •…",
-"url": "https://t.me/Engineering_Jobs19/35381",
-"origin": "",
-"source": "@Engineering_Jobs19",
-"facts": [
-"المكان مش مكتوب"
-],
-"region": "",
-"posted": "2026-12-24T15:42:53+00:00",
 "exact": true
 }
 ]
