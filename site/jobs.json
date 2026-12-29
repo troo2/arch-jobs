@@ -1,13 +1,51 @@
 {
-"updated": "2026-12-29T01:47:05+00:00",
-"problems": [
-"LinkedIn: الموقع رد بكود 429"
-],
-"linkedin_turn": 8,
+"updated": "2026-12-29T09:26:17+00:00",
+"problems": [],
+"linkedin_turn": 10,
 "rejected": [
-"li:4506690778"
+"li:4506690778",
+"li:4505063735",
+"li:4506628953",
+"li:4507012706",
+"li:4506828725",
+"li:4506698335",
+"li:4506356697"
 ],
 "jobs": [
+{
+"id": "tg-3ddad5ad7999dc075d7e9c3ab2d83ffc796b983fd310bab8f7ec5e424fa7481b",
+"key": "tg:3ddad5ad7999dc075d7e9c3ab2d83ffc796b983fd310bab8f7ec5e424fa7481b",
+"work": "freelance",
+"cat": "drawings",
+"title": "Hiring 4 Part-Time Engineering and Architectural Roles in Doha and Ar Rayyan",
+"summary": "🔗 https://jobs.el7far.com/qaTUSX • 2️⃣ Central AC Technician and Senior AC Technician at Chillzone Trading in Doha · 🔥 2 Roles • 🔗 https://jobs.el7far.com/qalT0K • 3️⃣ Car and Bike Delivery Drivers at Leaser Power (Snoonu Partner) in Doha · 🔥 2 Roles • 🔗…",
+"url": "https://t.me/qatarjo/57733",
+"origin": "",
+"source": "@qatarjo",
+"facts": [
+"الخليج"
+],
+"region": "gulf",
+"posted": "2026-12-29T08:00:43+00:00",
+"exact": true
+},
+{
+"id": "tg-65a0bb0140329c1dc169554a8307687565b1a3d31fa7e55a94151b85c2fd0030",
+"key": "tg:65a0bb0140329c1dc169554a8307687565b1a3d31fa7e55a94151b85c2fd0030",
+"work": "onsite",
+"cat": "interior",
+"title": "We are looking for talented and passionate professionals to join our growing interior design team in Heliopolis, Cairo.",
+"summary": "We currently have 2 Open Positions: • 1. 3D Interior Designer • Requirements: • 1–2 years of professional experience in 3D Interior Design. • Excellent creative and design skills with a strong eye for detail and aesthetics. • Proficiency in 3ds Max and Corona…",
+"url": "https://t.me/Jop_opportunities_for_engineers1/27201",
+"origin": "",
+"source": "@Jop_opportunities_for_engineers1",
+"facts": [
+"القاهرة الكبرى"
+],
+"region": "cairo",
+"posted": "2026-12-29T04:42:01+00:00",
+"exact": true
+},
 {
 "id": "li-4506636625",
 "key": "li:4506636625",
