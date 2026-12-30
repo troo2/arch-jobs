@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T11:12:46+00:00",
+"updated": "2026-12-30T14:19:11+00:00",
 "problems": [
 "LinkedIn: الموقع رد بكود 429"
 ],
@@ -11,9 +11,44 @@
 "li:4507012706",
 "li:4506828725",
 "li:4506698335",
-"li:4506356697"
+"li:4506356697",
+"li:4490422605"
 ],
 "jobs": [
+{
+"id": "tg-e2e94afb29cf7c4a06de55e6bafa85c275446b6fd353cbf3e26a82ad01957530",
+"key": "tg:e2e94afb29cf7c4a06de55e6bafa85c275446b6fd353cbf3e26a82ad01957530",
+"work": "onsite",
+"cat": "interior",
+"title": "مهندس معماري أول BIM",
+"summary": "خبرة 5–8 سنوات. • 3️⃣ مهندس مكتب فني معماري BIM • خبرة 4–7 سنوات. • 4️⃣ مصمم داخلي وإظهار معماري 3D • خبرة 3–6 سنوات. • 5️⃣ مهندس تصميم واجهات ولاندسكيب BIM • خبرة 3–6 سنوات. • 6️⃣ مهندس تصميم إنشائي BIM • خبرة 5–8 سنوات. • 7️⃣ مهندس تصميم كهرباء BIM • خبرة…",
+"url": "https://t.me/engob_eg/22422",
+"origin": "",
+"source": "@engob_eg",
+"facts": [
+"القاهرة الكبرى"
+],
+"region": "cairo",
+"posted": "2026-12-30T14:06:14+00:00",
+"exact": true
+},
+{
+"id": "tg-82b3b2265d44eef8284f7483d1f435924bc1ce838a32c94a79a49d8a5b34da39",
+"key": "tg:82b3b2265d44eef8284f7483d1f435924bc1ce838a32c94a79a49d8a5b34da39",
+"work": "freelance",
+"cat": "drawings",
+"title": "فرصة عمل حر لرسام أوتوكاد كهربائي للانضمام الفوري في الدوحة بقطر · ⚡ تعيين فوري",
+"summary": "🔗 https://jobs.el7far.com/qael8q • 3️⃣ وظيفة مسؤول صحة وسلامة مهنية في شركة تكنيب بقطر براتب 4000 ريال • 🔗 https://jobs.el7far.com/qaRmHz • 📤 شارك الرسالة مع صديق يبحث عن عمل — التقديم مباشر عبر الروابط • Jobs in Qatar | Gulf Jobs: HR Coordinator Vacancy at…",
+"url": "https://t.me/qatarjo/57755",
+"origin": "",
+"source": "@qatarjo",
+"facts": [
+"الخليج"
+],
+"region": "gulf",
+"posted": "2026-12-30T12:00:50+00:00",
+"exact": true
+},
 {
 "id": "tg-5df12fcfb6b6574fdf4e81dab913de5a53769dbb093697ea9ea9ec8f4ad6b6be",
 "key": "tg:5df12fcfb6b6574fdf4e81dab913de5a53769dbb093697ea9ea9ec8f4ad6b6be",
