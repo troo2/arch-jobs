@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T14:19:11+00:00",
+"updated": "2026-12-30T23:17:17+00:00",
 "problems": [
 "LinkedIn: الموقع رد بكود 429"
 ],
@@ -15,6 +15,23 @@
 "li:4490422605"
 ],
 "jobs": [
+{
+"id": "Freelancer-40890522",
+"key": "Freelancer:40890522",
+"work": "freelance",
+"cat": "interior",
+"title": "HVAC / VRF Engineer – Full Design, Load Calculations, BOQ and Shop Drawings for Wedding Hall",
+"summary": "HVAC / VRF Engineer – Full Design, Load Calculations, BOQ and Shop Drawings for Wedding Hall We need an independent HVAC mechanical engineer to design a complete, procurement-ready VRF/VRV Inverter air-conditioning and ventilation system for a wedding/event…",
+"url": "https://www.freelancer.com/projects/hvac/HVAC-VRF-Engineer-Full-Design",
+"origin": "",
+"source": "Freelancer",
+"facts": [
+"250-500 USD"
+],
+"region": "",
+"posted": "2026-12-30T22:22:12+00:00",
+"exact": true
+},
 {
 "id": "tg-e2e94afb29cf7c4a06de55e6bafa85c275446b6fd353cbf3e26a82ad01957530",
 "key": "tg:e2e94afb29cf7c4a06de55e6bafa85c275446b6fd353cbf3e26a82ad01957530",
@@ -654,23 +671,6 @@
 ],
 "region": "",
 "posted": "2026-12-25T23:34:49+00:00",
-"exact": true
-},
-{
-"id": "Freelancer-40883412",
-"key": "Freelancer:40883412",
-"work": "freelance",
-"cat": "interior",
-"title": "Architectural Freelancer for 3D Modeling",
-"summary": "As a freelance architect, I'm seeking an experienced professional in the architectural field to assist me with various tasks related to 3D modeling, design concept development, and construction documentation. Key Responsibilities: - 3D Modeling and Rendering:…",
-"url": "https://www.freelancer.com/projects/3d-modelling/Architectural-Freelancer-for-Modeling",
-"origin": "",
-"source": "Freelancer",
-"facts": [
-"250-750 USD"
-],
-"region": "",
-"posted": "2026-12-25T20:53:45+00:00",
 "exact": true
 }
 ]
