@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T09:39:02+00:00",
+"updated": "2027-01-01T17:42:12+00:00",
 "problems": [
 "LinkedIn: الموقع رد بكود 429"
 ],
-"linkedin_turn": 10,
+"linkedin_turn": 11,
 "rejected": [
 "li:4506690778",
 "li:4505063735",
@@ -672,23 +672,6 @@
 ],
 "region": "cairo",
 "posted": "2026-12-27T18:45:43+00:00",
-"exact": true
-},
-{
-"id": "tg-2c99820a81c933609815fe660da10a78523d1c5f30dbe4b263cc3ccbc1ba0f43",
-"key": "tg:2c99820a81c933609815fe660da10a78523d1c5f30dbe4b263cc3ccbc1ba0f43",
-"work": "onsite",
-"cat": "interior",
-"title": "Senior Interior Designer",
-"summary": "خبرة من 3 إلى 5 سنوات. • إجادة 3Ds Max, Corona / V-Ray, AutoCAD & Photoshop. • 2. Technical Office Architect • خبرة من 3 إلى 5 سنوات. • خبرة في اللوحات التنفيذية والتفاصيل الفنية وحصر الكميات والتسعير. • 📍 مكان العمل: القاهرة الجديدة. • 📩 للتقديم: إرسال CV…",
-"url": "https://t.me/Jop_opportunities_for_engineers1/27181",
-"origin": "https://www.facebook.com/share/1ASw6EuWM2/",
-"source": "@Jop_opportunities_for_engineers1",
-"facts": [
-"القاهرة الكبرى"
-],
-"region": "cairo",
-"posted": "2026-12-27T14:27:04+00:00",
 "exact": true
 }
 ]
