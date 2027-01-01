@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T17:42:12+00:00",
+"updated": "2027-01-01T23:29:34+00:00",
 "problems": [
 "LinkedIn: الموقع رد بكود 429"
 ],
@@ -15,6 +15,23 @@
 "li:4490422605"
 ],
 "jobs": [
+{
+"id": "Freelancer-40892710",
+"key": "Freelancer:40892710",
+"work": "freelance",
+"cat": "drawings",
+"title": "BIM-to-4D Villa Construction Visualization",
+"summary": "Hello, We are looking for a BIM specialist capable of handling a complete BIM-to-4D construction visualization package for a residential development project in Saudi Arabia. Project Overview: - 65 residential villas. - All villas are based on one typical…",
+"url": "https://www.freelancer.com/projects/bim-coordination/BIM-Villa-Construction-Visualization",
+"origin": "",
+"source": "Freelancer",
+"facts": [
+"30-250 USD"
+],
+"region": "gulf",
+"posted": "2027-01-01T21:21:24+00:00",
+"exact": true
+},
 {
 "id": "tg-8ac96c52b2a46f958ac5d0d5387fa017956f29d5b1368b9d83d76ce58672a459",
 "key": "tg:8ac96c52b2a46f958ac5d0d5387fa017956f29d5b1368b9d83d76ce58672a459",
@@ -655,23 +672,6 @@
 ],
 "region": "",
 "posted": "2026-12-28T10:34:43+00:00",
-"exact": true
-},
-{
-"id": "tg-96b86b09eb0db0af51cfe0f973ab7ce5dcfa8fca00aa610c33b21e1bb5d0e1d9",
-"key": "tg:96b86b09eb0db0af51cfe0f973ab7ce5dcfa8fca00aa610c33b21e1bb5d0e1d9",
-"work": "onsite",
-"cat": "drawings",
-"title": "مطلوب مهندس/ة معماري/ة – مكتب التصميم",
-"summary": "الشركة الدولية للتجارة والإنشاء (اتاك) – مدينة نصر • المهام: • تصميم معماري ولاندسكيب للفيلات والمشروعات • إعداد التصميمات المبدئية والنهائية والرسومات التنفيذية والتفاصيل • عمل موديلات 3D وصور (Renders) لعرض التصميم على العميل • التنسيق مع المكتب الفني…",
-"url": "https://t.me/Engineering_Jobs19/35411",
-"origin": "",
-"source": "@Engineering_Jobs19",
-"facts": [
-"القاهرة الكبرى"
-],
-"region": "cairo",
-"posted": "2026-12-27T18:45:43+00:00",
 "exact": true
 }
 ]
