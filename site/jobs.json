@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T03:40:49+00:00",
+"updated": "2027-01-02T10:49:50+00:00",
 "problems": [
 "LinkedIn: الموقع رد بكود 429"
 ],
@@ -15,6 +15,40 @@
 "li:4490422605"
 ],
 "jobs": [
+{
+"id": "Freelancer-40893278",
+"key": "Freelancer:40893278",
+"work": "freelance",
+"cat": "drawings",
+"title": "AutoCAD Apartment Floor Plan for 3 floors",
+"summary": "I need a clean, accurate AutoCAD floor plan created from my hand-drawn sketch with measurements. The drawing should include walls, doors, windows, and room names. Please show the overall apartment dimensions and the size of each room, without adding every…",
+"url": "https://www.freelancer.com/projects/cad-drafting-review/AutoCAD-Apartment-Floor-Plan-for",
+"origin": "",
+"source": "Freelancer",
+"facts": [
+"10-30 USD"
+],
+"region": "",
+"posted": "2027-01-02T09:41:04+00:00",
+"exact": true
+},
+{
+"id": "Freelancer-40893082",
+"key": "Freelancer:40893082",
+"work": "freelance",
+"cat": "drawings",
+"title": "Mixed-Use Building Planning Alternatives",
+"summary": "Project Title: Architectural Design for a Land Plot (Commercial – Administrative – Residential Investment Project) Project Nature and Location: Mixed-use building in the Arab Republic of Egypt. Estimated Area for Design: Approximately 1,300 square meters.…",
+"url": "https://www.freelancer.com/projects/building-designer/Mixed-Use-Building-Planning-Alternatives",
+"origin": "",
+"source": "Freelancer",
+"facts": [
+"30-250 USD"
+],
+"region": "",
+"posted": "2027-01-02T06:26:38+00:00",
+"exact": true
+},
 {
 "id": "Freelancer-40892710",
 "key": "Freelancer:40892710",
@@ -655,23 +689,6 @@
 ],
 "region": "",
 "posted": "2026-12-28T11:38:59+00:00",
-"exact": true
-},
-{
-"id": "tg-429e1c8173102d18225bba1fc2dfc4482b585b933b3618c4751bd7757bbadd26",
-"key": "tg:429e1c8173102d18225bba1fc2dfc4482b585b933b3618c4751bd7757bbadd26",
-"work": "onsite",
-"cat": "drawings",
-"title": "مهندس تنفيذ معماري",
-"summary": "3️⃣ مهندس تنفيذ كهرباء • 4️⃣ مهندس تنفيذ ميكانيكا • 💼 خبرة من 3 إلى 5 سنوات. • 📍 العمل بمواقع مشروعات الشركة حسب التكليف. • ✅ الشروط • ▪️ بكالوريوس هندسة في التخصص المطلوب. • ▪️ خبرة في التنفيذ والإشراف بالمواقع. • ▪️ إجادة AutoCAD وقراءة اللوحات الهندسية. •…",
-"url": "https://t.me/engob_eg/22409",
-"origin": "",
-"source": "@engob_eg",
-"facts": [
-"المكان مش مكتوب"
-],
-"region": "",
-"posted": "2026-12-28T10:34:43+00:00",
 "exact": true
 }
 ]
